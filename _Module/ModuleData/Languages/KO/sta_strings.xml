@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" type="string">
+  <tags>
+    <tag language="한국어" />
+  </tags>
+  <strings>
+    <string id="mm_title" text="매치메이커" />
+    <string id="mm_sort_name" text="이름:" />
+    <string id="mm_sort_age" text="나이" />
+    <string id="mm_sort_relation" text="관계" />
+    <string id="mm_sort_compatibility" text="궁합" />
+    <string id="mm_sort_dowry" text="Bridewealth" />
+    <string id="mm_sort_clan_tier" text="등급" />
+    <string id="mm_sort_stewardship" text="관리" />
+    <string id="mm_sort_medicine" text="의술" />
+    <string id="mm_sort_charm" text="매력" />
+    <string id="mm_sort_engineering" text="공학" />
+    <string id="mm_sort_leadership" text="리더십" />
+    <string id="mm_sort_trade" text="교역" />
+    <string id="mm_sort_skill" text="기술" />
+    <string id="mm_candidate_count_singular" text="{COUNT}명의 후보자를 찾았습니다." />
+    <string id="mm_candidate_count_plural" text="{COUNT}명의 후보자를 찾았습니다." />
+    <string id="mm_skills_tooltip" text="{STEWARDSHIP}: 관리&#10;{MEDICINE}: 의학&#10;{CHARM}: 매력&#10;{ENGINEERING}: 공학&#10;{LEADERSHIP}: 리더십&#10;{TRADE}: 거래" />
+    <string id="mm_traits_header" text="성격 특성:" />
+    <string id="mm_compatibility_tooltip" text="로맨스 적합도: {SCORE}%. \n, \n. 성격 특성과 관계의 일치성을 기반으로 합니다. 수치가 높을수록 좋습니다." />
+    <string id="mm_error_no_screen" text="Matchmaker: 활성 화면을 찾을 수 없습니다." />
+    <string id="mm_error_load_ui" text="Matchmaker: UI 프리팹 로드에 실패했습니다." />
+    <string id="mm_error_generic" text="매치메이커: {ERROR}" />
+    <string id="mm_label_no_clan" text="특정 부족에 속하지 않음" />
+    <string id="mm_label_unknown" text="알 수 없음" />
+    <string id="mm_label_player_default" text="플레이어" />
+    <string id="mm_label_traveling" text="여행" />
+    <string id="mm_label_home" text="집 ({SETTLEMENT})" />
+    <string id="mm_label_married_to" text="{SPOUSE}와 결혼했습니다." />
+    <string id="mm_label_unmarried" text="미혼" />
+    <string id="mm_label_clan" text="길드" />
+    <string id="mm_label_no_traits" text="특이한 점이 없습니다." />
+    <string id="mm_col_tier" text="등급" />
+    <string id="mm_col_age" text="나이" />
+    <string id="mm_col_dowry" text="Bridewealth" />
+    <string id="mm_button_refresh" text="새로 고침" />
+    <string id="mm_button_propose" text="제안하다" />
+    <string id="mm_button_meet" text="다음 백과사전을 확인하십시오" />
+    <string id="mm_stat_compatibility" text="조화사" />
+    <string id="mm_stat_relation" text="관직" />
+    <string id="mm_stat_dowry" text="추정 지참금" />
+    <string id="mm_stat_clan_tier" text="클랜 등급" />
+    <string id="mm_detail_skills" text="기술" />
+    <string id="mm_detail_traits" text="성격 특성" />
+    <string id="mm_detail_empty" text="목록에서 후보자를 선택하여 프로필을 확인하세요." />
+    <string id="mm_filter_unmarried_only" text="미혼자만 가능" />
+    <string id="mm_filter_all" text="다음 내용을 모두 표시합니다" />
+    <string id="mm_filter_married_only" text="기혼자만 가능합니다." />
+    <string id="mm_filter_any_relation" text="어떤 관계가 있습니까?" />
+    <string id="mm_filter_positive_relation" text="긍정적인 것만." />
+    <string id="mm_filter_friendly_relation" text="친근한 (50세 이상)" />
+    <string id="mm_settings_title" text="매치메이커" />
+    <string id="mm_settings_group_general" text="일반" />
+    <string id="mm_settings_group_hotkey" text="단축키" />
+    <string id="mm_settings_group_filters" text="다음은 지원자 필터입니다" />
+    <string id="mm_settings_subgroup_age" text="나이 범위" />
+    <string id="mm_settings_subgroup_gender" text="성별" />
+    <string id="mm_settings_subgroup_exclusions" text="제외 사항" />
+    <string id="mm_settings_subgroup_skills" text="최소 자격 요건" />
+    <string id="mm_settings_subgroup_relation" text="관계" />
+    <string id="mm_settings_group_display" text="다음 옵션들을 선택하여 화면 설정을 변경할 수 있습니다" />
+    <string id="mm_settings_group_gameplay" text="게임 플레이 특징" />
+    <string id="mm_settings_enable_mod" text="모드 활성화" />
+    <string id="mm_settings_enable_mod_hint" text="다음 스위치를 사용하면 매치메이커 모드를 완전히 활성화하거나 비활성화할 수 있습니다." />
+    <string id="mm_settings_hotkey_key" text="키" />
+    <string id="mm_settings_hotkey_key_hint" text="이 열쇠로 &quot;매치메이커&quot;를 열 수 있습니다. 캠페인 맵에서만 사용할 수 있습니다." />
+    <string id="mm_settings_hotkey_shift" text="다음 명령을 실행해야 합니다: SHIFT" />
+    <string id="mm_settings_hotkey_shift_hint" text="다음 기능을 활성화하면, 해당 키를 누를 때 SHIFT 키를 계속 누르고 있어야 합니다." />
+    <string id="mm_settings_hotkey_ctrl" text="다음 단축키를 사용해야 합니다: Ctrl" />
+    <string id="mm_settings_hotkey_ctrl_hint" text="다음 기능을 활성화하면, 해당 키를 누를 때 반드시 Ctrl 키를 함께 누르고 있어야 합니다." />
+    <string id="mm_settings_hotkey_alt" text="ALT 기능 필요" />
+    <string id="mm_settings_hotkey_alt_hint" text="ALT 키를 활성화하면, 해당 키를 누를 때 ALT 키를 동시에 누르고 있어야 합니다." />
+    <string id="mm_settings_min_age" text="최소 연령" />
+    <string id="mm_settings_min_age_hint" text="결혼을 고려하는 사람들의 최소 연령." />
+    <string id="mm_settings_max_age" text="최대 연령" />
+    <string id="mm_settings_max_age_hint" text="배우자 신청 자격의 최대 연령." />
+    <string id="mm_settings_allow_same_sex" text="동성 커플도 지원 자격으로 허용합니다" />
+    <string id="mm_settings_allow_same_sex_hint" text="(기본 설정) 동일 성별 후보자는 결혼 관련 모드를 통해 해당 커플이 가능한 경우에만 표시됩니다. (활성화) 모든 동일 성별 후보자가 표시됩니다." />
+    <string id="mm_settings_exclude_clan_leaders" text="다음 내용을 제외합니다: 길드장" />
+    <string id="mm_settings_exclude_clan_leaders_hint" text="이 기능을 활성화하면, 길드 리더는 기본적으로 숨겨져 있으며, 배우자 관련 모드를 통해 결혼할 수 있을 때만 나타납니다." />
+    <string id="mm_settings_exclude_wanderers" text="다음 단어를 제외합니다: Wanderers" />
+    <string id="mm_settings_exclude_wanderers_hint" text="이 기능을 활성화하면, 평민 신분(귀족 신분이 아닌)의 동료들은 기본적으로 숨겨져 있습니다. 단, 배우자를 설정할 수 있는 모드를 사용하는 경우, 해당 동료와 결혼할 수 있습니다." />
+    <string id="mm_settings_exclude_player_faction" text="다음 항목은 제외합니다: 본인 소속 길드 및 가족" />
+    <string id="mm_settings_exclude_player_faction_hint" text="다음 기능을 활성화하면, 귀하의 클랜 소속 영웅과 가까운 가족(부모, 자녀, 형제자매)은 제외됩니다." />
+    <string id="mm_settings_exclude_prisoners" text="죄수 제외" />
+    <string id="mm_settings_exclude_prisoners_hint" text="다음 기능을 활성화하면, 현재 수감 중인 영웅들은 목록에서 제외됩니다." />
+    <string id="mm_settings_exclude_married" text="기본 설정: 이미 결혼한 영웅은 숨김" />
+    <string id="mm_settings_exclude_married_hint" text="패널 내 결혼 필터의 기본 상태를 설정합니다. 패널을 다시 열지 않고도 언제든지 전환할 수 있습니다. 여러 번 결혼이 가능한 모드를 사용할 때 유용합니다." />
+    <string id="mm_settings_min_stewardship" text="최소한의 관리" />
+    <string id="mm_settings_min_stewardship_hint" text="다음 조건을 충족하는 후보자만 표시합니다. 이 필터를 사용하려면 최소한 이 수준 이상의 관리 능력(Stewardship) 값을 가진 후보자를 선택합니다. 필터를 비활성화하려면 0으로 설정하십시오." />
+    <string id="mm_settings_min_medicine" text="최소 약물 투여" />
+    <string id="mm_settings_min_medicine_hint" text="다음 조건을 충족하는 후보자만 표시합니다. &quot;의학&quot; 기술 수치가 최소 이 값 이상이어야 합니다. 이 필터를 사용하지 않으려면 0으로 설정하십시오." />
+    <string id="mm_settings_min_charm" text="최소한의 매력" />
+    <string id="mm_settings_min_charm_hint" text="다음 매력 기술 값을 가진 지원자만 표시합니다. 이 필터를 사용하지 않으려면 0으로 설정하십시오." />
+    <string id="mm_settings_min_leadership" text="최소한의 리더십" />
+    <string id="mm_settings_min_leadership_hint" text="다음 조건을 충족하는 후보자만 표시합니다. 이 필터를 사용하지 않으려면 값을 0으로 설정하십시오." />
+    <string id="mm_settings_min_relation" text="최소 관계" />
+    <string id="mm_settings_min_relation_hint" text="다음 기준 점수 이상의 관계 점수를 가진 후보자만 표시합니다. 이 필터를 비활성화하려면 -100으로 설정하십시오." />
+    <string id="mm_settings_show_age" text="나이 보기" />
+    <string id="mm_settings_show_age_hint" text="활성화되면, 후보자 목록의 각 행에 나이가 표시됩니다." />
+    <string id="mm_settings_show_clan" text="클랜 이름을 표시합니다" />
+    <string id="mm_settings_show_clan_hint" text="다음 기능이 활성화되면, 후보자 목록의 각 행에 소속된 클랜 이름이 표시됩니다." />
+    <string id="mm_settings_show_clan_tier" text="클랜 등급 보기" />
+    <string id="mm_settings_show_clan_tier_hint" text="클랜 등급이 활성화되면, 상세 정보 패널에 해당 등급이 표시됩니다." />
+    <string id="mm_settings_show_culture" text="문화 표시" />
+    <string id="mm_settings_show_culture_hint" text="다음 기능을 활성화하면, 후보 목록의 각 행에 문화 정보가 표시됩니다." />
+    <string id="mm_settings_show_location" text="다음 위치를 보여줍니다" />
+    <string id="mm_settings_show_location_hint" text="활성화하면, 현재 위치가 상세 정보 패널에 표시됩니다." />
+    <string id="mm_settings_show_relation" text="관계 표시" />
+    <string id="mm_settings_show_relation_hint" text="활성화되면, 관계 점수가 후보 목록의 각 행과 상세 정보 패널에 표시됩니다." />
+    <string id="mm_settings_show_compatibility" text="호환성 점수 보기" />
+    <string id="mm_settings_show_compatibility_hint" text="다음 기능이 활성화되면, 후보 목록과 상세 정보 창에 연애 호환도 점수가 표시됩니다." />
+    <string id="mm_settings_show_dowry" text="다음은 지참금 비용을 보여줍니다" />
+    <string id="mm_settings_show_dowry_hint" text="활성화되면, 상세 패널에 예상되는 지참금 비용이 표시됩니다." />
+    <string id="mm_settings_show_skills" text="다음 기술을 보여주세요" />
+    <string id="mm_settings_show_skills_hint" text="다음 기능이 활성화되면, 상세 정보 패널에 주요 기술 목록이 표시됩니다." />
+    <string id="mm_settings_show_leadership" text="리더십을 발휘하십시오" />
+    <string id="mm_settings_show_leadership_hint" text="리더십 기술이 활성화되면, 상세 정보 패널에 해당 기술이 표시됩니다." />
+    <string id="mm_settings_show_trade" text="교역 표시" />
+    <string id="mm_settings_show_trade_hint" text="다음 기능이 활성화되면, 해당 기술은 상세 정보 패널에 표시됩니다." />
+    <string id="mm_settings_show_traits" text="다음과 같은 성격 특성을 보여주세요" />
+    <string id="mm_settings_show_traits_hint" text="다음 기능이 활성화되면, 상세 정보 패널에 성격 특성이 표시됩니다." />
+    <string id="mm_settings_enable_meet" text="'Meet' 기능 활성화 (백과사전 보기)" />
+    <string id="mm_settings_enable_meet_hint" text="활성화되면, 상세 정보 패널에 있는 버튼을 통해 해당 후보의 백과사전 페이지를 열 수 있습니다." />
+    <string id="mm_settings_show_all_heroes" text="모든 영웅 캐릭터를 표시합니다 (전투 지역 제한 무시)" />
+    <string id="mm_settings_show_all_heroes_hint" text="다음 기능을 활성화하면, 게임 내에서 해당 영웅을 만나지 않았더라도 모든 이용 가능한 영웅 목록을 표시합니다." />
+    <string id="mm_settings_enable_quick_marriage" text="빠른 결혼 기능을 활성화합니다" />
+    <string id="mm_settings_enable_quick_marriage_hint" text="설정을 활성화하면 상세 정보 패널에 &quot;제안&quot; 버튼이 표시되어 즉시 결혼 제안을 할 수 있습니다." />
+    <string id="mm_propose_cant_afford" text="{DOWRY} 금화가 필요하지만, 현재 {GOLD} 금화만 가지고 있습니다." />
+    <string id="mm_propose_title" text="결혼 제안" />
+    <string id="mm_propose_confirm" text="{CANDIDATE_NAME}와(과) 결혼하시겠습니까?\n\n지참금: {DOWRY} 골드\n보유 골드: {GOLD} 골드" />
+    <string id="mm_propose_warn_candidate_leads" text="\n\n참고: {CANDIDATE}이 {CLAN}을 지배합니다. 배우자 모드는 해당 부족에 어떤 일이 일어날지 결정하며, 지참금은 지불되지 않습니다." />
+    <string id="mm_propose_warn_player_married" text="참고: 현재 {SPOUSE}와 결혼 중입니다." />
+    <string id="mm_propose_warn_candidate_married" text="경고: {CANDIDATE}는 현재 {SPOUSE}와 결혼 중입니다." />
+    <string id="mm_propose_yes" text="제안하다" />
+    <string id="mm_propose_no" text="취소" />
+    <string id="mm_propose_success" text="당신은 이제 {SPOUSE_NAME}와 결혼했습니다!" />
+    <string id="mm_propose_refused_leaders" text="당신과 {CANDIDATE}은 모두 각자의 부족을 이끌고 있습니다. 이 게임에서는 두 부족의 지도자가 결혼할 수 없습니다. 따라서 &quot;Spouses Reforged&quot;와 같은, 배우자 시스템을 추가하는 모드를 설치해야 합니다." />
+    <string id="mm_propose_refused" text="결혼 규정에 따르면, {CANDIDATE}과 결혼하는 것은 허용되지 않습니다. 예물은 지불되지 않았습니다." />
+    <string id="mm_propose_error" text="결혼 실패: {ERROR}" />
+    <string id="mm_settings_update_notice" text="업데이트 안내" />
+    <string id="mm_settings_update_notice_hint" text="게임 시작 시 한 번씩 alkeari.com에 최신 버전의 매치메이커 버전을 문의하고, 최신 버전이 출시되면 메시지를 표시합니다. 귀하 또는 귀하의 게임에 대한 정보는 전혀 전송하지 않습니다." />
+    <string id="mm_update_notice" text="매치메이커 {NEWER}가 출시되었습니다. 현재 {CURRENT} 버전을 사용하고 있습니다." />
+  </strings>
+</base>

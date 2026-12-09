@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" type="string">
+  <tags>
+    <tag language="繁體中文" />
+  </tags>
+  <strings>
+    <string id="mm_title" text="媒人" />
+    <string id="mm_sort_name" text="名稱" />
+    <string id="mm_sort_age" text="年齡" />
+    <string id="mm_sort_relation" text="關係" />
+    <string id="mm_sort_compatibility" text="比較" />
+    <string id="mm_sort_dowry" text="聘金" />
+    <string id="mm_sort_clan_tier" text="等級" />
+    <string id="mm_sort_stewardship" text="管理" />
+    <string id="mm_sort_medicine" text="醫藥" />
+    <string id="mm_sort_charm" text="魅力" />
+    <string id="mm_sort_engineering" text="工程學" />
+    <string id="mm_sort_leadership" text="領導力" />
+    <string id="mm_sort_trade" text="交易" />
+    <string id="mm_sort_skill" text="技能" />
+    <string id="mm_candidate_count_singular" text="找到 {COUNT} 位候選人。" />
+    <string id="mm_candidate_count_plural" text="找到 {COUNT} 位候選人。" />
+    <string id="mm_skills_tooltip" text="管理：{STEWARDSHIP}\n醫學：{MEDICINE}\n魅力：{CHARM}\n工程：{ENGINEERING}\n領導：{LEADERSHIP}\n貿易：{TRADE}" />
+    <string id="mm_traits_header" text="個性特徵：" />
+    <string id="mm_compatibility_tooltip" text="浪漫相性：{SCORE}%&#10;\n\n根據性格特徵和關係的匹配程度。數值越高越好。" />
+    <string id="mm_error_no_screen" text="媒人：未找到任何正在使用的螢幕。" />
+    <string id="mm_error_load_ui" text="媒人：未能載入使用者介面預製資源。" />
+    <string id="mm_error_generic" text="媒人：{ERROR}" />
+    <string id="mm_label_no_clan" text="沒有氏族" />
+    <string id="mm_label_unknown" text="未知" />
+    <string id="mm_label_player_default" text="玩家" />
+    <string id="mm_label_traveling" text="旅行中" />
+    <string id="mm_label_home" text="家園 ({SETTLEMENT})" />
+    <string id="mm_label_married_to" text="已與 {SPOUSE} 結為夫妻。" />
+    <string id="mm_label_unmarried" text="單身" />
+    <string id="mm_label_clan" text="氏族" />
+    <string id="mm_label_no_traits" text="沒有顯著的特徵。" />
+    <string id="mm_col_tier" text="等級" />
+    <string id="mm_col_age" text="年齡" />
+    <string id="mm_col_dowry" text="聘金" />
+    <string id="mm_button_refresh" text="重新整理" />
+    <string id="mm_button_propose" text="提議" />
+    <string id="mm_button_meet" text="檢視百科全書" />
+    <string id="mm_stat_compatibility" text="協調者" />
+    <string id="mm_stat_relation" text="職務" />
+    <string id="mm_stat_dowry" text="估計的嫁妝金額" />
+    <string id="mm_stat_clan_tier" text="家族等级" />
+    <string id="mm_detail_skills" text="技能" />
+    <string id="mm_detail_traits" text="個性特徵" />
+    <string id="mm_detail_empty" text="從列表中選擇一位候選人，即可查看其個人資料。" />
+    <string id="mm_filter_unmarried_only" text="單身人士專用" />
+    <string id="mm_filter_all" text="顯示全部" />
+    <string id="mm_filter_married_only" text="已婚人士專用" />
+    <string id="mm_filter_any_relation" text="任何關係" />
+    <string id="mm_filter_positive_relation" text="僅顯示正面評價。" />
+    <string id="mm_filter_friendly_relation" text="友善 (50+)" />
+    <string id="mm_settings_title" text="媒人" />
+    <string id="mm_settings_group_general" text="一般" />
+    <string id="mm_settings_group_hotkey" text="快捷鍵" />
+    <string id="mm_settings_group_filters" text="候選人篩選條件" />
+    <string id="mm_settings_subgroup_age" text="年齡範圍" />
+    <string id="mm_settings_subgroup_gender" text="性別" />
+    <string id="mm_settings_subgroup_exclusions" text="排除項目" />
+    <string id="mm_settings_subgroup_skills" text="最低技能要求" />
+    <string id="mm_settings_subgroup_relation" text="關係" />
+    <string id="mm_settings_group_display" text="顯示選項" />
+    <string id="mm_settings_group_gameplay" text="遊戲特色" />
+    <string id="mm_settings_enable_mod" text="啟用模組" />
+    <string id="mm_settings_enable_mod_hint" text="啟用或停用「配對器」模組的總開關。" />
+    <string id="mm_settings_hotkey_key" text="按鍵" />
+    <string id="mm_settings_hotkey_key_hint" text="用於開啟「配對器」的鑰匙。僅在「戰役地圖」上有效。" />
+    <string id="mm_settings_hotkey_shift" text="需要變更" />
+    <string id="mm_settings_hotkey_shift_hint" text="當啟用此功能時，必須同時按住 SHIFT 鍵，然後再按下其他鍵。" />
+    <string id="mm_settings_hotkey_ctrl" text="需要按下 CTRL 鍵。" />
+    <string id="mm_settings_hotkey_ctrl_hint" text="當啟用此功能時，必須同時按住 Ctrl 鍵，然後再按下其他鍵。" />
+    <string id="mm_settings_hotkey_alt" text="需要按住 ALT 鍵" />
+    <string id="mm_settings_hotkey_alt_hint" text="當啟用此功能時，必須同時按住 ALT 鍵，然後再按下其他鍵。" />
+    <string id="mm_settings_min_age" text="最低年齡" />
+    <string id="mm_settings_min_age_hint" text="配偶申請者的最低年齡。" />
+    <string id="mm_settings_max_age" text="最高年齡" />
+    <string id="mm_settings_max_age_hint" text="配偶移民申請者的最高年齡限制。" />
+    <string id="mm_settings_allow_same_sex" text="允許同性伴侶參選" />
+    <string id="mm_settings_allow_same_sex_hint" text="默認狀態：同性候選人只會出現在允許同性伴侶的模組中。開啟狀態：所有同性候選人都會顯示。" />
+    <string id="mm_settings_exclude_clan_leaders" text="排除氏族領袖" />
+    <string id="mm_settings_exclude_clan_leaders_hint" text="啟用此功能後，氏族領袖將會被隱藏，除非您安裝了某種模組，允許您與他們結婚。" />
+    <string id="mm_settings_exclude_wanderers" text="排除遊民。" />
+    <string id="mm_settings_exclude_wanderers_hint" text="啟用此功能後，流浪者（指沒有貴族身份的同伴）將會被隱藏，除非您安裝了某種模組，允許您與他們結婚。" />
+    <string id="mm_settings_exclude_player_faction" text="排除自己的氏族與家人" />
+    <string id="mm_settings_exclude_player_faction_hint" text="啟用後，來自您自己的家族和您的直系親屬（父母、子女、兄弟姐妹）的英雄將被排除。" />
+    <string id="mm_settings_exclude_prisoners" text="排除俘虜" />
+    <string id="mm_settings_exclude_prisoners_hint" text="當啟用此功能時，目前被囚禁的英雄將不會被顯示。" />
+    <string id="mm_settings_exclude_married" text="默認設定：隱藏已婚英雄角色" />
+    <string id="mm_settings_exclude_married_hint" text="設定面板內「已婚」篩選器的預設狀態。 可以在任何時間切換此設定，無需重新開啟面板。 對於允許多重婚姻的模組非常有用。" />
+    <string id="mm_settings_min_stewardship" text="最低管理" />
+    <string id="mm_settings_min_stewardship_hint" text="僅顯示擁有至少此「管理」技能值的候選人。設定為 0 以禁用此篩選器。" />
+    <string id="mm_settings_min_medicine" text="最低醫藥" />
+    <string id="mm_settings_min_medicine_hint" text="僅顯示醫學技能值至少達到指定數值的候選人。設定為 0 以禁用此篩選器。" />
+    <string id="mm_settings_min_charm" text="最低魅力" />
+    <string id="mm_settings_min_charm_hint" text="僅顯示魅力技能值至少達到指定數值的候選人。設定為 0 以禁用此篩選器。" />
+    <string id="mm_settings_min_leadership" text="最低領導力" />
+    <string id="mm_settings_min_leadership_hint" text="僅顯示具備至少此領導能力值的候選人。設定為 0 以停用此篩選器。" />
+    <string id="mm_settings_min_relation" text="最低關係" />
+    <string id="mm_settings_min_relation_hint" text="僅顯示關係分數至少為此值的候選項目。設定為 -100 以停用此篩選器。" />
+    <string id="mm_settings_show_age" text="顯示年齡" />
+    <string id="mm_settings_show_age_hint" text="當啟用此功能時，候選人列表中的每一行都會顯示其年齡。" />
+    <string id="mm_settings_show_clan" text="顯示家族名稱" />
+    <string id="mm_settings_show_clan_hint" text="當啟用此功能時，氏族名稱會顯示在候選列表的每一行中。" />
+    <string id="mm_settings_show_clan_tier" text="顯示家族等級" />
+    <string id="mm_settings_show_clan_tier_hint" text="當啟用此功能時，家族等級將顯示在詳細資訊面板中。" />
+    <string id="mm_settings_show_culture" text="展示文化" />
+    <string id="mm_settings_show_culture_hint" text="當啟用此功能時，候選名單的每一列都會顯示文化資訊。" />
+    <string id="mm_settings_show_location" text="顯示位置" />
+    <string id="mm_settings_show_location_hint" text="當啟用此功能時，詳細資訊面板會顯示您的目前位置。" />
+    <string id="mm_settings_show_relation" text="顯示關聯" />
+    <string id="mm_settings_show_relation_hint" text="當啟用此功能時，關聯分數會顯示在候選列表的每一行以及詳細資訊面板中。" />
+    <string id="mm_settings_show_compatibility" text="顯示相容性評分" />
+    <string id="mm_settings_show_compatibility_hint" text="當此功能啟用時，潛在匹配对象的兼容性評分將顯示在候選項目列表中以及詳細資訊面板中。" />
+    <string id="mm_settings_show_dowry" text="顯示聘金費用" />
+    <string id="mm_settings_show_dowry_hint" text="當此功能啟用時，預估的聘金費用將顯示在詳細資訊面板中。" />
+    <string id="mm_settings_show_skills" text="展示技能" />
+    <string id="mm_settings_show_skills_hint" text="當啟用此功能時，關鍵技能將顯示在詳細資訊面板中。" />
+    <string id="mm_settings_show_leadership" text="展示領導力" />
+    <string id="mm_settings_show_leadership_hint" text="當啟用後，領導技能將顯示在詳細資訊面板中。" />
+    <string id="mm_settings_show_trade" text="展示商品" />
+    <string id="mm_settings_show_trade_hint" text="當啟用後，交易技能將會顯示在詳細資訊面板中。" />
+    <string id="mm_settings_show_traits" text="展示個人特質" />
+    <string id="mm_settings_show_traits_hint" text="當啟用此功能時，人物特徵將顯示在詳細資訊面板中。" />
+    <string id="mm_settings_enable_meet" text="啟用「Meet」（查看百科全書）" />
+    <string id="mm_settings_enable_meet_hint" text="當啟用此功能時，詳細資訊面板中的一個按鈕會開啟該候選人的百科全書頁面。" />
+    <string id="mm_settings_show_all_heroes" text="顯示所有英雄（忽略迷霧效果）" />
+    <string id="mm_settings_show_all_heroes_hint" text="啟用後，會顯示所有符合條件的英雄，無論您是否已在遊戲中遇到過他們。" />
+    <string id="mm_settings_enable_quick_marriage" text="啟用快速結婚功能" />
+    <string id="mm_settings_enable_quick_marriage_hint" text="啟用後，會在詳細資訊面板中顯示一個「求婚」按鈕，方便使用者立即發出求婚邀請。" />
+    <string id="mm_propose_cant_afford" text="您無法負擔 {DOWRY} 金幣的聘禮。您目前只有 {GOLD} 金幣。" />
+    <string id="mm_propose_title" text="求婚" />
+    <string id="mm_propose_confirm" text="您是否希望與 {CANDIDATE_NAME} 結婚？\n\n聘禮費用：{DOWRY} 金幣\n您的金幣：{GOLD} 金幣" />
+    <string id="mm_propose_warn_candidate_leads" text="\n\n注意：{CANDIDATE} 势力领先于 {CLAN} 势力。您的配偶模组会决定该家族的命运，并且不会支付任何聘礼。" />
+    <string id="mm_propose_warn_player_married" text="注意：您目前已與 {SPOUSE} 結為夫妻。" />
+    <string id="mm_propose_warn_candidate_married" text="警告：{CANDIDATE} 目前已與 {SPOUSE} 結婚。" />
+    <string id="mm_propose_yes" text="提議" />
+    <string id="mm_propose_no" text="取消" />
+    <string id="mm_propose_success" text="你現在已與 {SPOUSE_NAME} 結為夫妻！" />
+    <string id="mm_propose_refused_leaders" text="您和{CANDIDATE}都各自领导一个氏族。 游戏不允许两个氏族首领结婚。 您需要一个允许结婚的模组，例如“Spouses Reforged”。" />
+    <string id="mm_propose_refused" text="婚姻规定不允许您与{CANDIDATE}结婚。 没有支付任何聘礼。" />
+    <string id="mm_propose_error" text="婚姻失敗：{ERROR}" />
+    <string id="mm_settings_update_notice" text="更新通知" />
+    <string id="mm_settings_update_notice_hint" text="每當遊戲開始時，會詢問 alkeari.com 哪個版本的「配對器」是最新版本，並在有更新版本時顯示提示訊息。它不會傳送任何關於您或您的遊戲的資訊。" />
+    <string id="mm_update_notice" text="「媒人」{NEWER}已發布。您目前正在使用{CURRENT}版本。" />
+  </strings>
+</base>

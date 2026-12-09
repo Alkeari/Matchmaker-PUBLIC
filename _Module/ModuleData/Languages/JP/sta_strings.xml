@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" type="string">
+  <tags>
+    <tag language="日本語" />
+  </tags>
+  <strings>
+    <string id="mm_title" text="マッチメーカー" />
+    <string id="mm_sort_name" text="名前" />
+    <string id="mm_sort_age" text="年齢" />
+    <string id="mm_sort_relation" text="関係" />
+    <string id="mm_sort_compatibility" text="相性" />
+    <string id="mm_sort_dowry" text="持参金" />
+    <string id="mm_sort_clan_tier" text="ティア" />
+    <string id="mm_sort_stewardship" text="管理" />
+    <string id="mm_sort_medicine" text="医術" />
+    <string id="mm_sort_charm" text="魅力" />
+    <string id="mm_sort_engineering" text="工学" />
+    <string id="mm_sort_leadership" text="リーダーシップ" />
+    <string id="mm_sort_trade" text="貿易" />
+    <string id="mm_sort_skill" text="スキル" />
+    <string id="mm_candidate_count_singular" text="{COUNT} 人の候補が見つかりました。" />
+    <string id="mm_candidate_count_plural" text="{COUNT} 人の候補者が見つかりました。" />
+    <string id="mm_skills_tooltip" text="管理: {STEWARDSHIP}\n医学: {MEDICINE}\n魅力: {CHARM}\n工学: {ENGINEERING}\nリーダーシップ: {LEADERSHIP}\n貿易: {TRADE}" />
+    <string id="mm_traits_header" text="性格特性：" />
+    <string id="mm_compatibility_tooltip" text="ロマンチックな相性：{SCORE}%。\n\n パーソナリティの類似性と関係性に基づいて算出されます。数値が高いほど相性が良いことを示します。" />
+    <string id="mm_error_no_screen" text="マッチメーカー：アクティブな画面が見つかりませんでした。" />
+    <string id="mm_error_load_ui" text="マッチメーカー：UIのプレハブの読み込みに失敗しました。" />
+    <string id="mm_error_generic" text="マッチメーカー：{ERROR}" />
+    <string id="mm_label_no_clan" text="特定の組織やグループに属していない" />
+    <string id="mm_label_unknown" text="不明" />
+    <string id="mm_label_player_default" text="プレイヤー" />
+    <string id="mm_label_traveling" text="旅行" />
+    <string id="mm_label_home" text="ホーム ({SETTLEMENT})" />
+    <string id="mm_label_married_to" text="{SPOUSE}と結婚しています。" />
+    <string id="mm_label_unmarried" text="未婚" />
+    <string id="mm_label_clan" text="クラン" />
+    <string id="mm_label_no_traits" text="特筆すべき特徴はありません。" />
+    <string id="mm_col_tier" text="ティア" />
+    <string id="mm_col_age" text="年齢" />
+    <string id="mm_col_dowry" text="持参金" />
+    <string id="mm_button_refresh" text="更新" />
+    <string id="mm_button_propose" text="提案する" />
+    <string id="mm_button_meet" text="百科事典を表示" />
+    <string id="mm_stat_compatibility" text="協調性" />
+    <string id="mm_stat_relation" text="職種" />
+    <string id="mm_stat_dowry" text="推定される持参金" />
+    <string id="mm_stat_clan_tier" text="クランのランク" />
+    <string id="mm_detail_skills" text="スキル" />
+    <string id="mm_detail_traits" text="性格特性" />
+    <string id="mm_detail_empty" text="リストから候補者を選択して、プロフィールを表示します。" />
+    <string id="mm_filter_unmarried_only" text="独身者限定" />
+    <string id="mm_filter_all" text="すべてを表示" />
+    <string id="mm_filter_married_only" text="既婚者のみ" />
+    <string id="mm_filter_any_relation" text="すべての関係" />
+    <string id="mm_filter_positive_relation" text="好意的のみ" />
+    <string id="mm_filter_friendly_relation" text="フレンドリー (50代以上)" />
+    <string id="mm_settings_title" text="マッチメーカー" />
+    <string id="mm_settings_group_general" text="一般" />
+    <string id="mm_settings_group_hotkey" text="ホットキー" />
+    <string id="mm_settings_group_filters" text="候補者絞り込み機能" />
+    <string id="mm_settings_subgroup_age" text="年齢層" />
+    <string id="mm_settings_subgroup_gender" text="性別" />
+    <string id="mm_settings_subgroup_exclusions" text="除外項目" />
+    <string id="mm_settings_subgroup_skills" text="最低限必要なスキル" />
+    <string id="mm_settings_subgroup_relation" text="関係" />
+    <string id="mm_settings_group_display" text="表示オプション" />
+    <string id="mm_settings_group_gameplay" text="ゲームプレイの特徴" />
+    <string id="mm_settings_enable_mod" text="Modを有効化" />
+    <string id="mm_settings_enable_mod_hint" text="マスタースイッチを使用して、マッチメーカーの改造機能を完全に有効または無効にすることができます。" />
+    <string id="mm_settings_hotkey_key" text="キー" />
+    <string id="mm_settings_hotkey_key_hint" text="マッチメーカーを開けるための鍵です。キャンペーンマップでのみ使用可能です。" />
+    <string id="mm_settings_hotkey_shift" text="SHIFTキーが必要です。" />
+    <string id="mm_settings_hotkey_shift_hint" text="SHIFキーを有効にすると、キーを押す際にSHIFキーを同時に押し続ける必要があります。" />
+    <string id="mm_settings_hotkey_ctrl" text="Ctrlキーが必要です" />
+    <string id="mm_settings_hotkey_ctrl_hint" text="Ctrlキーを押した状態を維持しながら、目的のキーを押す必要があります。" />
+    <string id="mm_settings_hotkey_alt" text="ALTが必要です" />
+    <string id="mm_settings_hotkey_alt_hint" text="ALTキーを有効にした場合、キーを押す際にALTキーを同時に押し続ける必要があります。" />
+    <string id="mm_settings_min_age" text="最低年齢" />
+    <string id="mm_settings_min_age_hint" text="配偶者候補者の最低年齢。" />
+    <string id="mm_settings_max_age" text="最大年齢" />
+    <string id="mm_settings_max_age_hint" text="配偶者候補者の年齢制限（上限）。" />
+    <string id="mm_settings_allow_same_sex" text="同性間の候補者も受け入れる" />
+    <string id="mm_settings_allow_same_sex_hint" text="(デフォルト): 同じ性別の候補者は、結婚に関するMODがその組み合わせを許可している場合にのみ表示されます。 オン: すべての同じ性別の候補者が表示されます。" />
+    <string id="mm_settings_exclude_clan_leaders" text="クランのリーダーを除外します" />
+    <string id="mm_settings_exclude_clan_leaders_hint" text="この機能が有効になっている場合、クランのリーダーは通常は表示されませんが、配偶者に関するMODを導入することで、彼らと結婚できるようになる場合があります。" />
+    <string id="mm_settings_exclude_wanderers" text="ワンドラーズを除外する" />
+    <string id="mm_settings_exclude_wanderers_hint" text="この機能が有効になっている場合、身分の高い人物ではない「放浪者」は、結婚MODによって彼らと結婚できる場合を除き、通常は表示されません。" />
+    <string id="mm_settings_exclude_player_faction" text="ご自身のクランや家族を除外します" />
+    <string id="mm_settings_exclude_player_faction_hint" text="この機能が有効になると、ご自身のクランのメンバーや、ご家族（ご両親、お子様、兄弟姉妹）は対象から除外されます。" />
+    <string id="mm_settings_exclude_prisoners" text="受刑者を対象外とする" />
+    <string id="mm_settings_exclude_prisoners_hint" text="有効にすると、現在投獄されている英雄は対象から除外されます。" />
+    <string id="mm_settings_exclude_married" text="既婚のキャラクターはデフォルトで非表示にします" />
+    <string id="mm_settings_exclude_married_hint" text="このオプションは、ゲーム内の結婚フィルターの初期設定を決定します。この設定は、パネルを再開することなくいつでも変更できます。複数の結婚を可能にするMODを使用する場合に特に役立ちます。" />
+    <string id="mm_settings_min_stewardship" text="最低管理" />
+    <string id="mm_settings_min_stewardship_hint" text="候補者の「責任感」スキル値が、この数値以上である場合にのみ、候補者を表示します。このフィルターを無効にするには、値を0に設定してください。" />
+    <string id="mm_settings_min_medicine" text="最少薬量" />
+    <string id="mm_settings_min_medicine_hint" text="候補者を表示する際に、医学のスキル値が少なくともこの値以上のもののみを表示します。このフィルターを無効にするには、0に設定してください。" />
+    <string id="mm_settings_min_charm" text="最低魅力" />
+    <string id="mm_settings_min_charm_hint" text="候補者を表示する際に、魅力スキルがこの値以上である必要があります。このフィルターを無効にするには、0に設定してください。" />
+    <string id="mm_settings_min_leadership" text="最低リーダーシップ" />
+    <string id="mm_settings_min_leadership_hint" text="候補者のリーダーシップスキルが、この値以上である場合にのみ、候補者を表示します。このフィルターを無効にするには、値を0に設定してください。" />
+    <string id="mm_settings_min_relation" text="最小の関係" />
+    <string id="mm_settings_min_relation_hint" text="候補者の関連度スコアが、この値以上である場合にのみ、候補者を表示します。このフィルタを無効にするには、-100 に設定してください。" />
+    <string id="mm_settings_show_age" text="年齢を表示" />
+    <string id="mm_settings_show_age_hint" text="候補者リストの各行に、年齢が表示されます（この機能が有効になっている場合）。" />
+    <string id="mm_settings_show_clan" text="クラン名を表示します" />
+    <string id="mm_settings_show_clan_hint" text="有効にすると、候補者リストの各行に所属するクラン名が表示されます。" />
+    <string id="mm_settings_show_clan_tier" text="クランのティアを表示します" />
+    <string id="mm_settings_show_clan_tier_hint" text="詳細パネルで、クランのランクが表示されます（この機能が有効になっている場合）。" />
+    <string id="mm_settings_show_culture" text="文化を表示" />
+    <string id="mm_settings_show_culture_hint" text="候補者リストの各行に、文化情報が表示されます。" />
+    <string id="mm_settings_show_location" text="場所を表示" />
+    <string id="mm_settings_show_location_hint" text="詳細パネルで、現在地が表示されます（この機能が有効になっている場合）。" />
+    <string id="mm_settings_show_relation" text="関係を表示" />
+    <string id="mm_settings_show_relation_hint" text="関係性のスコアは、有効に設定されている場合、候補者リストの各行と詳細パネルに表示されます。" />
+    <string id="mm_settings_show_compatibility" text="互換性スコアを表示します" />
+    <string id="mm_settings_show_compatibility_hint" text="候補者リストと詳細パネルで、ロマンス相性スコアが表示されます（有効にした場合）。" />
+    <string id="mm_settings_show_dowry" text="婚姻費用を表示します" />
+    <string id="mm_settings_show_dowry_hint" text="有効にすると、詳細パネルに推定されるお嫁入り費用が表示されます。" />
+    <string id="mm_settings_show_skills" text="スキルを表示" />
+    <string id="mm_settings_show_skills_hint" text="詳細パネルを有効にすると、主要なスキルが表示されます。" />
+    <string id="mm_settings_show_leadership" text="リーダーシップを発揮する" />
+    <string id="mm_settings_show_leadership_hint" text="リーダーシップスキルが有効になっている場合、詳細パネルにその情報が表示されます。" />
+    <string id="mm_settings_show_trade" text="貿易を表示" />
+    <string id="mm_settings_show_trade_hint" text="機能が有効になっている場合、取引スキルは詳細パネルに表示されます。" />
+    <string id="mm_settings_show_traits" text="性格特性を表示する" />
+    <string id="mm_settings_show_traits_hint" text="詳細パネルで、パーソナリティ設定が有効になっている場合、その特性が表示されます。" />
+    <string id="mm_settings_enable_meet" text="&quot;Meet&quot;機能を有効にする (百科事典を表示)" />
+    <string id="mm_settings_enable_meet_hint" text="詳細パネルで、この機能が有効になっている場合、ボタンをクリックすると、候補者の百科事典ページが開きます。" />
+    <string id="mm_settings_show_all_heroes" text="すべてのヒーローを表示（霧の影響を無視）" />
+    <string id="mm_settings_show_all_heroes_hint" text="有効にすると、ゲーム内でまだ出会っていない場合でも、条件を満たすすべてのヒーローが表示されます。" />
+    <string id="mm_settings_enable_quick_marriage" text="迅速な結婚を可能にする" />
+    <string id="mm_settings_enable_quick_marriage_hint" text="有効にすると、詳細パネルに「プロポーズ」ボタンが表示され、その場で結婚の申し込みができます。" />
+    <string id="mm_propose_cant_afford" text="{DOWRY}の金貨の支払いはできません。現在、{GOLD}の金貨しか持っていません。" />
+    <string id="mm_propose_title" text="結婚の申し込み" />
+    <string id="mm_propose_confirm" text="{CANDIDATE_NAME} と結婚しますか？\n\n持参金：{DOWRY} ゴールド\n所持金：{GOLD} ゴールド" />
+    <string id="mm_propose_warn_candidate_leads" text="\n\n注意：{CANDIDATE}が{CLAN}を支配します。その氏族の運命は、配偶者モッドの設定によって決定され、持参金は一切支払われません。" />
+    <string id="mm_propose_warn_player_married" text="注：あなたは現在、{SPOUSE}と結婚しています。" />
+    <string id="mm_propose_warn_candidate_married" text="警告：{CANDIDATE}は現在、{SPOUSE}と結婚しています。" />
+    <string id="mm_propose_yes" text="提案する" />
+    <string id="mm_propose_no" text="キャンセル" />
+    <string id="mm_propose_success" text="あなたは{SPOUSE_NAME}と結婚しました！" />
+    <string id="mm_propose_refused_leaders" text="あなたと{CANDIDATE}はそれぞれ一族を率いています。このゲームでは、二人の一族の長が結婚することはできません。そのため、「Spouses Reforged」のような、結婚を可能にするMODが必要になります。" />
+    <string id="mm_propose_refused" text="結婚に関する規定により、あなたは{CANDIDATE}と結婚することはできません。また、結納金は支払われていません。" />
+    <string id="mm_propose_error" text="結婚に失敗しました：{ERROR}" />
+    <string id="mm_settings_update_notice" text="更新のお知らせ" />
+    <string id="mm_settings_update_notice_hint" text="ゲームを開始するたびに、alkeari.comに問い合わせて、Matchmakerの最新バージョンを確認し、新しいバージョンがリリースされた場合はメッセージを表示します。あなたやあなたのゲームに関する情報は一切送信しません。" />
+    <string id="mm_update_notice" text="マッチメーカー {NEWER} がリリースされました。お客様は {CURRENT} をご利用中です。" />
+  </strings>
+</base>

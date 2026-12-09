@@ -1,0 +1,687 @@
+<Prefab>
+  <Constants />
+  <VisualDefinitions />
+  <Window>
+    <!-- Full-screen dark overlay -->
+    <BrushWidget DoNotAcceptEvents="false"
+            WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+            Brush="MM.Scrim">
+      <Children>
+
+        <!-- Main panel — fills the entire screen with a small inner margin -->
+        <BrushWidget DoNotAcceptEvents="false"
+                WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                MarginLeft="12" MarginRight="12" MarginTop="8" MarginBottom="8"
+                Brush="MM.Panel">
+          <Children>
+
+            <!-- ════════════════════════════════════════════════
+                 VERTICAL FLOW: header → filter bar → body
+                 ════════════════════════════════════════════════ -->
+            <ListPanel DoNotAcceptEvents="false"
+                       WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                       StackLayout.LayoutMethod="VerticalTopToBottom"
+                       MarginLeft="18" MarginRight="18" MarginTop="6" MarginBottom="6">
+              <Children>
+
+                <!-- ═══ HEADER (fixed 72px) ═══ -->
+                <Widget DoNotAcceptEvents="true"
+                        WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="72">
+                  <Children>
+                    <RichTextWidget DoNotAcceptEvents="true"
+                                    WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40"
+                                    MarginTop="6" HorizontalAlignment="Left"
+                                    Text="@TitleText" Brush="MM.Text.Title" />
+                    <RichTextWidget DoNotAcceptEvents="true"
+                                    WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="24"
+                                    MarginTop="44" HorizontalAlignment="Left"
+                                    Text="@CandidateCountText" Brush="MM.Text.Secondary" />
+                    <!-- Close button -->
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed"
+                                  SuggestedWidth="40" SuggestedHeight="40"
+                                  HorizontalAlignment="Right" VerticalAlignment="Top" MarginTop="12"
+                                  Command.Click="ExecuteClose" DoNotPassEventsToChildren="true" Brush="MM.Button.Secondary">
+                      <Children>
+                        <TextWidget DoNotAcceptEvents="true"
+                                    WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                    HorizontalAlignment="Center" VerticalAlignment="Center"
+                                    Text="X" Brush="MM.Text.Button" />
+                      </Children>
+                    </ButtonWidget>
+                    <!-- Refresh button -->
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed"
+                                  SuggestedWidth="90" SuggestedHeight="36"
+                                  HorizontalAlignment="Right" VerticalAlignment="Top" MarginTop="16" MarginRight="50"
+                                  Command.Click="ExecuteRefresh" DoNotPassEventsToChildren="true" Brush="MM.Button.Secondary">
+                      <Children>
+                        <TextWidget DoNotAcceptEvents="true"
+                                    WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                    HorizontalAlignment="Center" VerticalAlignment="Center"
+                                    Text="@RefreshText" Brush="MM.Text.Button" />
+                      </Children>
+                    </ButtonWidget>
+                  </Children>
+                </Widget>
+
+                <!-- Divider below header -->
+                <BrushWidget DoNotAcceptEvents="true"
+                        WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2"
+                        Brush="MM.Hairline" />
+
+                <!-- ═══ FILTER BAR (fixed 52px) ═══ -->
+                <Widget DoNotAcceptEvents="false"
+                        WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="52">
+                  <Children>
+                    <ListPanel DoNotAcceptEvents="false"
+                               WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                               StackLayout.LayoutMethod="HorizontalLeftToRight"
+                               MarginTop="7" MarginBottom="7">
+                      <Children>
+                        <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="MM.Field">
+                          <Children>
+                            <EditableTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                MarginLeft="10" MarginRight="10"
+                                                Text="@SearchText" Brush="MM.Field.Text" />
+                          </Children>
+                        </BrushWidget>
+                        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent"
+                                      SuggestedWidth="155" MarginLeft="10"
+                                      Command.Click="ExecuteCycleMarriedFilter" DoNotPassEventsToChildren="true" Brush="MM.Button.Secondary">
+                          <Children>
+                            <TextWidget DoNotAcceptEvents="true"
+                                        WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                        HorizontalAlignment="Center" VerticalAlignment="Center"
+                                        Text="@FilterMarriedModeText" Brush="MM.Text.Button" />
+                          </Children>
+                        </ButtonWidget>
+                        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent"
+                                      SuggestedWidth="145" MarginLeft="8"
+                                      Command.Click="ExecuteCycleRelationFilter" DoNotPassEventsToChildren="true" Brush="MM.Button.Secondary">
+                          <Children>
+                            <TextWidget DoNotAcceptEvents="true"
+                                        WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                        HorizontalAlignment="Center" VerticalAlignment="Center"
+                                        Text="@FilterRelationModeText" Brush="MM.Text.Button" />
+                          </Children>
+                        </ButtonWidget>
+                      </Children>
+                    </ListPanel>
+                  </Children>
+                </Widget>
+
+                <!-- Divider below filter bar -->
+                <BrushWidget DoNotAcceptEvents="true"
+                        WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2"
+                        Brush="MM.Hairline" />
+
+                <!-- ═══ BODY: left pane + right pane (fills remaining height) ═══ -->
+                <Widget DoNotAcceptEvents="false"
+                        WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+                  <Children>
+                    <ListPanel DoNotAcceptEvents="false"
+                               WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                               StackLayout.LayoutMethod="HorizontalLeftToRight">
+                      <Children>
+
+                        <!-- ── LEFT PANE: candidate list (fixed 410px wide) ── -->
+                        <Widget DoNotAcceptEvents="false"
+                                WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="410">
+                          <Children>
+                            <ListPanel DoNotAcceptEvents="false"
+                                       WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                       StackLayout.LayoutMethod="VerticalTopToBottom">
+                              <Children>
+
+                                <!-- Sort bar (fixed 44px) -->
+                                <BrushWidget DoNotAcceptEvents="false"
+                                        WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="44"
+                                        Brush="MM.Well">
+                                  <Children>
+                                    <ListPanel DoNotAcceptEvents="false"
+                                               WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                               StackLayout.LayoutMethod="HorizontalLeftToRight"
+                                               MarginLeft="4" MarginTop="4" MarginBottom="4">
+                                      <Children>
+                                        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="68" MarginRight="3"
+                                                      Command.Click="ExecuteSortByName" DoNotPassEventsToChildren="true" Brush="MM.Button.Secondary">
+                                          <Children><TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                      HorizontalAlignment="Center" VerticalAlignment="Center" Text="@SortNameText" Brush="MM.Text.Button" /></Children>
+                                        </ButtonWidget>
+                                        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="46" MarginRight="3"
+                                                      Command.Click="ExecuteSortByAge" DoNotPassEventsToChildren="true" Brush="MM.Button.Secondary">
+                                          <Children><TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                      HorizontalAlignment="Center" VerticalAlignment="Center" Text="@SortAgeText" Brush="MM.Text.Button" /></Children>
+                                        </ButtonWidget>
+                                        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="46" MarginRight="3"
+                                                      Command.Click="ExecuteSortByCompatibility" DoNotPassEventsToChildren="true" Brush="MM.Button.Secondary">
+                                          <Children><TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                      HorizontalAlignment="Center" VerticalAlignment="Center" Text="@SortCompatibilityText" Brush="MM.Text.Button" /></Children>
+                                        </ButtonWidget>
+                                        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="40" MarginRight="3"
+                                                      Command.Click="ExecuteSortByRelation" DoNotPassEventsToChildren="true" Brush="MM.Button.Secondary">
+                                          <Children><TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                      HorizontalAlignment="Center" VerticalAlignment="Center" Text="@SortRelationText" Brush="MM.Text.Button" /></Children>
+                                        </ButtonWidget>
+                                        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="54" MarginRight="3"
+                                                      Command.Click="ExecuteSortByDowry" DoNotPassEventsToChildren="true" Brush="MM.Button.Secondary">
+                                          <Children><TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                      HorizontalAlignment="Center" VerticalAlignment="Center" Text="@SortDowryText" Brush="MM.Text.Button" /></Children>
+                                        </ButtonWidget>
+                                        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="46" MarginRight="3"
+                                                      Command.Click="ExecuteSortByClanTier" DoNotPassEventsToChildren="true" Brush="MM.Button.Secondary">
+                                          <Children><TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                      HorizontalAlignment="Center" VerticalAlignment="Center" Text="@SortClanTierText" Brush="MM.Text.Button" /></Children>
+                                        </ButtonWidget>
+                                        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="84"
+                                                      Command.Click="ExecuteCycleSkillSort" DoNotPassEventsToChildren="true" Brush="MM.Button.Secondary">
+                                          <Children><TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                      HorizontalAlignment="Center" VerticalAlignment="Center" Text="@SortSkillText" Brush="MM.Text.Button" /></Children>
+                                        </ButtonWidget>
+                                      </Children>
+                                    </ListPanel>
+                                  </Children>
+                                </BrushWidget>
+
+                                <!-- Candidate list (fills remaining height in left pane) -->
+                                <Widget DoNotAcceptEvents="false"
+                                        WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+                                  <Children>
+                                    <ScrollablePanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                     ClipRect="CandidateListClip"
+                                                     InnerPanel="CandidateListClip\CandidateListInner"
+                                                     VerticalScrollbar="..\CandidateScrollbar"
+                                                     AutoHideScrollBars="true">
+                                      <Children>
+                                        <Widget Id="CandidateListClip"
+                                                WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                ClipContents="true">
+                                          <Children>
+                                            <ListPanel Id="CandidateListInner"
+                                                       WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren"
+                                                       DataSource="{FilteredCandidates}"
+                                                       StackLayout.LayoutMethod="VerticalTopToBottom">
+                                              <ItemTemplate>
+                                                <!-- Candidate row -->
+                                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed"
+                                                        SuggestedHeight="84" MarginBottom="3">
+                                                  <Children>
+                                                    <!-- Row background (click = select candidate) -->
+                                                    <ButtonWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                                  Command.Click="ExecuteSelect" Brush="MM.Row" IsSelected="@IsSelected" />
+                                                    <!-- Gold edge on the chosen candidate -->
+                                                    <BrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="4"
+                                                                 HorizontalAlignment="Left" Brush="MM.Accent" IsVisible="@IsSelected" />
+                                                    <!-- Row content -->
+                                                    <ListPanel DoNotAcceptEvents="true"
+                                                               WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                               StackLayout.LayoutMethod="HorizontalLeftToRight"
+                                                               MarginLeft="10" MarginRight="6" MarginTop="6" MarginBottom="6">
+                                                      <Children>
+                                                        <!-- Gender icon -->
+                                                        <TextWidget DoNotAcceptEvents="true"
+                                                                    WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="24"
+                                                                    HorizontalAlignment="Center" VerticalAlignment="Center"
+                                                                    Text="@GenderIcon" Brush="MM.Text.Body" />
+                                                        <!-- Name + subtitle + marriage status -->
+                                                        <Widget DoNotAcceptEvents="true"
+                                                                WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                                MarginLeft="8">
+                                                          <Children>
+                                                            <RichTextWidget DoNotAcceptEvents="true"
+                                                                            WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="28"
+                                                                            MarginTop="4"
+                                                                            Text="@Name" Brush="MM.Row.Title" />
+                                                            <TextWidget DoNotAcceptEvents="true"
+                                                                        WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="20"
+                                                                        MarginTop="30"
+                                                                        Text="@ListSubtitleText" Brush="MM.Text.Secondary" />
+                                                            <TextWidget DoNotAcceptEvents="true"
+                                                                        WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="18"
+                                                                        MarginTop="50"
+                                                                        Text="@MarriageStatusText" Brush="MM.Text.Secondary" />
+                                                          </Children>
+                                                        </Widget>
+                                                        <!-- Compat % + relation (right-aligned) -->
+                                                        <Widget DoNotAcceptEvents="true"
+                                                                WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="72">
+                                                          <Children>
+                                                            <RichTextWidget DoNotAcceptEvents="true"
+                                                                            WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="28"
+                                                                            MarginTop="8" HorizontalAlignment="Right"
+                                                                            Text="@CompatibilityColoredText" Brush="MM.Text.Body"
+                                                                            IsVisible="@ShowCompatibility" />
+                                                            <RichTextWidget DoNotAcceptEvents="true"
+                                                                            WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="22"
+                                                                            MarginTop="38" HorizontalAlignment="Right"
+                                                                            Text="@RelationColoredText" Brush="MM.Text.Body"
+                                                                            IsVisible="@ShowRelation" />
+                                                          </Children>
+                                                        </Widget>
+                                                      </Children>
+                                                    </ListPanel>
+                                                  </Children>
+                                                </Widget>
+                                              </ItemTemplate>
+                                            </ListPanel>
+                                          </Children>
+                                        </Widget>
+                                      </Children>
+                                    </ScrollablePanel>
+                                    <ScrollbarWidget Id="CandidateScrollbar"
+                                                     WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="14"
+                                                     HorizontalAlignment="Right"
+                                                     AlignmentAxis="Vertical" Handle="CandidateScrollHandle"
+                                                     MinValue="0" MaxValue="100">
+                                      <Children>
+                                        <BrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="4"
+                                                HorizontalAlignment="Center"
+                                                Brush="MM.Scrollbar.Track" />
+                                        <ImageWidget Id="CandidateScrollHandle"
+                                                     WidthSizePolicy="Fixed" HeightSizePolicy="Fixed"
+                                                     SuggestedWidth="12" SuggestedHeight="38"
+                                                     HorizontalAlignment="Center"
+                                                     Brush="MM.Scrollbar.Handle" />
+                                      </Children>
+                                    </ScrollbarWidget>
+                                  </Children>
+                                </Widget>
+
+                              </Children>
+                            </ListPanel>
+                          </Children>
+                        </Widget>
+
+                        <!-- Vertical divider between panes -->
+                        <BrushWidget DoNotAcceptEvents="true"
+                                WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2"
+                                MarginLeft="4" MarginRight="4"
+                                Brush="MM.Hairline" />
+
+                        <!-- ── RIGHT PANE: detail panel ── -->
+                        <Widget DoNotAcceptEvents="false"
+                                WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                MarginLeft="4">
+                          <Children>
+
+                            <!-- Empty state -->
+                            <Widget DoNotAcceptEvents="true"
+                                    WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                    IsVisible="@HasNoSelectedCandidate">
+                              <Children>
+                                <TextWidget DoNotAcceptEvents="true"
+                                            WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                            HorizontalAlignment="Center" VerticalAlignment="Center"
+                                            Text="@EmptyDetailText" Brush="MM.Text.Body" />
+                              </Children>
+                            </Widget>
+
+                            <!-- Detail panel (shown when a candidate is selected) -->
+                            <Widget DoNotAcceptEvents="false"
+                                    WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                    IsVisible="@HasSelectedCandidate">
+                              <Children>
+                                <!-- Scope all children to SelectedCandidate -->
+                                <Widget DataSource="{SelectedCandidate}"
+                                        DoNotAcceptEvents="false"
+                                        WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+                                  <Children>
+
+                                    <!-- VerticalTopToBottom flow: header → separator → scrollable body → separator → footer -->
+                                    <ListPanel DoNotAcceptEvents="false"
+                                               WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                               StackLayout.LayoutMethod="VerticalTopToBottom"
+                                               MarginLeft="8" MarginRight="8">
+                                      <Children>
+
+                                        <!-- ─ Detail header (fixed height: name + subtitle + stats) ─ -->
+                                        <Widget DoNotAcceptEvents="true"
+                                                WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="190">
+                                          <Children>
+                                            <!-- Gold edge: the same chosen mark as the selected row -->
+                                            <BrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="4" SuggestedHeight="96"
+                                                         MarginTop="12" HorizontalAlignment="Left" Brush="MM.Accent" />
+                                            <ListPanel DoNotAcceptEvents="true"
+                                                       WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                       StackLayout.LayoutMethod="VerticalTopToBottom"
+                                                       MarginTop="10" MarginLeft="16" MarginRight="8">
+                                              <Children>
+                                                <!-- Candidate name -->
+                                                <RichTextWidget DoNotAcceptEvents="true"
+                                                                WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40"
+                                                                Text="@Name" Brush="MM.Text.Title" />
+                                                <!-- Clan · Tier subtitle -->
+                                                <TextWidget DoNotAcceptEvents="true"
+                                                            WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="24"
+                                                            MarginTop="4"
+                                                            Text="@DetailSubtitleText" Brush="MM.Text.Secondary" />
+                                                <!-- Location -->
+                                                <TextWidget DoNotAcceptEvents="true"
+                                                            WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="22"
+                                                            MarginTop="4"
+                                                            Text="@Location" Brush="MM.Text.Body"
+                                                            IsVisible="@ShowLocation" />
+                                                <!-- Marriage status -->
+                                                <TextWidget DoNotAcceptEvents="true"
+                                                            WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="22"
+                                                            MarginTop="4"
+                                                            Text="@MarriageStatusText" Brush="MM.Text.Secondary" />
+                                                <!-- Quick stat boxes row -->
+                                                <ListPanel DoNotAcceptEvents="true"
+                                                           WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="60"
+                                                           MarginTop="8"
+                                                           StackLayout.LayoutMethod="HorizontalLeftToRight">
+                                                  <Children>
+                                                    <!-- Compatibility box -->
+                                                    <BrushWidget DoNotAcceptEvents="true"
+                                                            WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="140"
+                                                            MarginRight="8" Brush="MM.Well"
+                                                            IsVisible="@ShowCompatibility">
+                                                      <Children>
+                                                        <TextWidget DoNotAcceptEvents="true"
+                                                                    WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="18"
+                                                                    MarginTop="6" HorizontalAlignment="Center"
+                                                                    Text="@LabelCompatibility" Brush="MM.Text.StatLabel" />
+                                                        <RichTextWidget DoNotAcceptEvents="true"
+                                                                        WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="26"
+                                                                        MarginTop="26" HorizontalAlignment="Center"
+                                                                        Text="@CompatibilityColoredText" Brush="MM.Text.Stat" />
+                                                      </Children>
+                                                    </BrushWidget>
+                                                    <!-- Relation box -->
+                                                    <BrushWidget DoNotAcceptEvents="true"
+                                                            WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="120"
+                                                            MarginRight="8" Brush="MM.Well"
+                                                            IsVisible="@ShowRelation">
+                                                      <Children>
+                                                        <TextWidget DoNotAcceptEvents="true"
+                                                                    WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="18"
+                                                                    MarginTop="6" HorizontalAlignment="Center"
+                                                                    Text="@LabelRelation" Brush="MM.Text.StatLabel" />
+                                                        <RichTextWidget DoNotAcceptEvents="true"
+                                                                        WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="26"
+                                                                        MarginTop="26" HorizontalAlignment="Center"
+                                                                        Text="@RelationColoredText" Brush="MM.Text.Stat" />
+                                                      </Children>
+                                                    </BrushWidget>
+                                                    <!-- Dowry box -->
+                                                    <BrushWidget DoNotAcceptEvents="true"
+                                                            WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="160"
+                                                            MarginRight="8" Brush="MM.Well"
+                                                            IsVisible="@ShowDowry">
+                                                      <Children>
+                                                        <TextWidget DoNotAcceptEvents="true"
+                                                                    WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="18"
+                                                                    MarginTop="6" HorizontalAlignment="Center"
+                                                                    Text="@LabelEstDowry" Brush="MM.Text.StatLabel" />
+                                                        <TextWidget DoNotAcceptEvents="true"
+                                                                    WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="26"
+                                                                    MarginTop="26" HorizontalAlignment="Center"
+                                                                    Text="@DowryText" Brush="MM.Text.Stat" />
+                                                      </Children>
+                                                    </BrushWidget>
+                                                    <!-- Clan tier box -->
+                                                    <BrushWidget DoNotAcceptEvents="true"
+                                                            WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="120"
+                                                            Brush="MM.Well"
+                                                            IsVisible="@ShowClanTier">
+                                                      <Children>
+                                                        <TextWidget DoNotAcceptEvents="true"
+                                                                    WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="18"
+                                                                    MarginTop="6" HorizontalAlignment="Center"
+                                                                    Text="@LabelClanTier" Brush="MM.Text.StatLabel" />
+                                                        <TextWidget DoNotAcceptEvents="true"
+                                                                    WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="26"
+                                                                    MarginTop="26" HorizontalAlignment="Center"
+                                                                    Text="@ClanTierText" Brush="MM.Text.Stat" />
+                                                      </Children>
+                                                    </BrushWidget>
+                                                  </Children>
+                                                </ListPanel>
+                                              </Children>
+                                            </ListPanel>
+                                          </Children>
+                                        </Widget>
+
+                                        <!-- Separator -->
+                                        <BrushWidget DoNotAcceptEvents="true"
+                                                WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2"
+                                                Brush="MM.Hairline" />
+
+                                        <!-- ─ Scrollable skill + traits body (fills remaining space) ─ -->
+                                        <Widget DoNotAcceptEvents="false"
+                                                WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+                                          <Children>
+                                            <ScrollablePanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                             ClipRect="DetailBodyClip"
+                                                             InnerPanel="DetailBodyClip\DetailBodyInner"
+                                                             VerticalScrollbar="..\DetailScrollbar"
+                                                             AutoHideScrollBars="true">
+                                              <Children>
+                                                <Widget Id="DetailBodyClip"
+                                                        WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                        ClipContents="true">
+                                                  <Children>
+                                                    <ListPanel Id="DetailBodyInner"
+                                                               WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren"
+                                                               StackLayout.LayoutMethod="VerticalTopToBottom"
+                                                               MarginLeft="6" MarginRight="24" MarginTop="10" MarginBottom="10">
+                                                      <Children>
+
+                                                        <!-- Skills section header -->
+                                                        <TextWidget DoNotAcceptEvents="true"
+                                                                    WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="26"
+                                                                    MarginBottom="8" IsVisible="@ShowSkills"
+                                                                    Text="@SkillsSectionTitle" Brush="MM.Text.Heading" />
+
+                                                        <!-- Stewardship -->
+                                                        <Widget DoNotAcceptEvents="true"
+                                                                WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="28"
+                                                                MarginBottom="6" IsVisible="@ShowSkills">
+                                                          <Children>
+                                                            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                                       StackLayout.LayoutMethod="HorizontalLeftToRight">
+                                                              <Children>
+                                                                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="130"
+                                                                            VerticalAlignment="Center" Text="@LabelStewardship" Brush="MM.Text.Body" />
+                                                                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                                            HorizontalAlignment="Right" VerticalAlignment="Center" Text="@StewardshipText" Brush="MM.Text.Body" />
+                                                              </Children>
+                                                            </ListPanel>
+                                                          </Children>
+                                                        </Widget>
+
+                                                        <!-- Medicine -->
+                                                        <Widget DoNotAcceptEvents="true"
+                                                                WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="28"
+                                                                MarginBottom="6" IsVisible="@ShowSkills">
+                                                          <Children>
+                                                            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                                       StackLayout.LayoutMethod="HorizontalLeftToRight">
+                                                              <Children>
+                                                                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="130"
+                                                                            VerticalAlignment="Center" Text="@LabelMedicine" Brush="MM.Text.Body" />
+                                                                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                                            HorizontalAlignment="Right" VerticalAlignment="Center" Text="@MedicineText" Brush="MM.Text.Body" />
+                                                              </Children>
+                                                            </ListPanel>
+                                                          </Children>
+                                                        </Widget>
+
+                                                        <!-- Charm -->
+                                                        <Widget DoNotAcceptEvents="true"
+                                                                WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="28"
+                                                                MarginBottom="6" IsVisible="@ShowSkills">
+                                                          <Children>
+                                                            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                                       StackLayout.LayoutMethod="HorizontalLeftToRight">
+                                                              <Children>
+                                                                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="130"
+                                                                            VerticalAlignment="Center" Text="@LabelCharm" Brush="MM.Text.Body" />
+                                                                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                                            HorizontalAlignment="Right" VerticalAlignment="Center" Text="@CharmText" Brush="MM.Text.Body" />
+                                                              </Children>
+                                                            </ListPanel>
+                                                          </Children>
+                                                        </Widget>
+
+                                                        <!-- Engineering -->
+                                                        <Widget DoNotAcceptEvents="true"
+                                                                WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="28"
+                                                                MarginBottom="6" IsVisible="@ShowSkills">
+                                                          <Children>
+                                                            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                                       StackLayout.LayoutMethod="HorizontalLeftToRight">
+                                                              <Children>
+                                                                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="130"
+                                                                            VerticalAlignment="Center" Text="@LabelEngineering" Brush="MM.Text.Body" />
+                                                                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                                            HorizontalAlignment="Right" VerticalAlignment="Center" Text="@EngineeringText" Brush="MM.Text.Body" />
+                                                              </Children>
+                                                            </ListPanel>
+                                                          </Children>
+                                                        </Widget>
+
+                                                        <!-- Leadership -->
+                                                        <Widget DoNotAcceptEvents="true"
+                                                                WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="28"
+                                                                MarginBottom="6" IsVisible="@ShowLeadership">
+                                                          <Children>
+                                                            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                                       StackLayout.LayoutMethod="HorizontalLeftToRight">
+                                                              <Children>
+                                                                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="130"
+                                                                            VerticalAlignment="Center" Text="@LabelLeadership" Brush="MM.Text.Body" />
+                                                                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                                            HorizontalAlignment="Right" VerticalAlignment="Center" Text="@LeadershipText" Brush="MM.Text.Body" />
+                                                              </Children>
+                                                            </ListPanel>
+                                                          </Children>
+                                                        </Widget>
+
+                                                        <!-- Trade -->
+                                                        <Widget DoNotAcceptEvents="true"
+                                                                WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="28"
+                                                                MarginBottom="16" IsVisible="@ShowTrade">
+                                                          <Children>
+                                                            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                                       StackLayout.LayoutMethod="HorizontalLeftToRight">
+                                                              <Children>
+                                                                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="130"
+                                                                            VerticalAlignment="Center" Text="@LabelTrade" Brush="MM.Text.Body" />
+                                                                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                                            HorizontalAlignment="Right" VerticalAlignment="Center" Text="@TradeText" Brush="MM.Text.Body" />
+                                                              </Children>
+                                                            </ListPanel>
+                                                          </Children>
+                                                        </Widget>
+
+                                                        <!-- Traits section header -->
+                                                        <TextWidget DoNotAcceptEvents="true"
+                                                                    WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="26"
+                                                                    MarginBottom="8" IsVisible="@ShowTraits"
+                                                                    Text="@TraitsSectionTitle" Brush="MM.Text.Heading" />
+
+                                                        <!-- Traits display text -->
+                                                        <TextWidget DoNotAcceptEvents="true"
+                                                                    WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="24"
+                                                                    MarginBottom="4" IsVisible="@ShowTraits"
+                                                                    Text="@TraitsDisplayText" Brush="MM.Text.Body" />
+
+                                                      </Children>
+                                                    </ListPanel>
+                                                  </Children>
+                                                </Widget>
+                                              </Children>
+                                            </ScrollablePanel>
+                                            <ScrollbarWidget Id="DetailScrollbar"
+                                                             WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="13"
+                                                             HorizontalAlignment="Right"
+                                                             AlignmentAxis="Vertical" Handle="DetailScrollHandle"
+                                                             MinValue="0" MaxValue="100">
+                                              <Children>
+                                                <BrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="4"
+                                                        HorizontalAlignment="Center"
+                                                        Brush="MM.Scrollbar.Track" />
+                                                <ImageWidget Id="DetailScrollHandle"
+                                                             WidthSizePolicy="Fixed" HeightSizePolicy="Fixed"
+                                                             SuggestedWidth="11" SuggestedHeight="36"
+                                                             HorizontalAlignment="Center"
+                                                             Brush="MM.Scrollbar.Handle" />
+                                              </Children>
+                                            </ScrollbarWidget>
+                                          </Children>
+                                        </Widget>
+
+                                        <!-- Separator above footer -->
+                                        <BrushWidget DoNotAcceptEvents="true"
+                                                WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2"
+                                                Brush="MM.Hairline" />
+
+                                        <!-- ─ Action footer (fixed 64px) ─ -->
+                                        <Widget DoNotAcceptEvents="false"
+                                                WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="64">
+                                          <Children>
+                                            <ListPanel DoNotAcceptEvents="false"
+                                                       WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                       StackLayout.LayoutMethod="HorizontalLeftToRight"
+                                                       MarginTop="12" MarginBottom="12" MarginLeft="4">
+                                              <Children>
+                                                <!-- Meet / Encyclopedia -->
+                                                <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="185"
+                                                              Command.Click="ExecuteMeet" DoNotPassEventsToChildren="true"
+                                                              Brush="MM.Button.Secondary" IsVisible="@ShowMeet">
+                                                  <Children>
+                                                    <TextWidget DoNotAcceptEvents="true"
+                                                                WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                                HorizontalAlignment="Center" VerticalAlignment="Center"
+                                                                Text="@MeetText" Brush="MM.Text.Button" />
+                                                  </Children>
+                                                </ButtonWidget>
+                                                <!-- Propose -->
+                                                <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="185"
+                                                              MarginLeft="12"
+                                                              Command.Click="ExecutePropose" DoNotPassEventsToChildren="true"
+                                                              Brush="MM.Button.Primary" IsVisible="@ShowPropose">
+                                                  <Children>
+                                                    <TextWidget DoNotAcceptEvents="true"
+                                                                WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                                HorizontalAlignment="Center" VerticalAlignment="Center"
+                                                                Text="@ProposeText" Brush="MM.Text.ButtonPrimary" />
+                                                  </Children>
+                                                </ButtonWidget>
+                                                <!-- Dowry label (right-aligned) -->
+                                                <TextWidget DoNotAcceptEvents="true"
+                                                            WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                                            HorizontalAlignment="Right" VerticalAlignment="Center"
+                                                            Text="@DowryLabelText" Brush="MM.Text.Body"
+                                                            IsVisible="@ShowDowry" />
+                                              </Children>
+                                            </ListPanel>
+                                          </Children>
+                                        </Widget>
+
+                                      </Children>
+                                    </ListPanel>
+
+                                  </Children>
+                                </Widget>
+                              </Children>
+                            </Widget>
+
+                          </Children>
+                        </Widget>
+
+                      </Children>
+                    </ListPanel>
+                  </Children>
+                </Widget>
+
+              </Children>
+            </ListPanel>
+
+          </Children>
+        </BrushWidget>
+      </Children>
+    </BrushWidget>
+  </Window>
+</Prefab>

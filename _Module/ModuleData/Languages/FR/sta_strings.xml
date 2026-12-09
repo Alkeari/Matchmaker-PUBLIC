@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" type="string">
+  <tags>
+    <tag language="Français" />
+  </tags>
+  <strings>
+    <string id="mm_title" text="Matchmaker" />
+    <string id="mm_sort_name" text="Nom" />
+    <string id="mm_sort_age" text="Âge" />
+    <string id="mm_sort_relation" text="Rel." />
+    <string id="mm_sort_compatibility" text="Comp." />
+    <string id="mm_sort_dowry" text="Dot." />
+    <string id="mm_sort_clan_tier" text="Niveau" />
+    <string id="mm_sort_stewardship" text="Intendance" />
+    <string id="mm_sort_medicine" text="Médecine" />
+    <string id="mm_sort_charm" text="Charme" />
+    <string id="mm_sort_engineering" text="Ingénierie" />
+    <string id="mm_sort_leadership" text="Commandement" />
+    <string id="mm_sort_trade" text="Commerce" />
+    <string id="mm_sort_skill" text="Compétence" />
+    <string id="mm_candidate_count_singular" text="{COUNT} candidat trouvé" />
+    <string id="mm_candidate_count_plural" text="{COUNT} candidats trouvés." />
+    <string id="mm_skills_tooltip" text="Stewardship: {STEWARDSHIP}\nMédecine: {MEDICINE}\nCharme: {CHARM}\nIngénierie: {ENGINEERING}\nLeadership: {LEADERSHIP}\nCommerce: {TRADE}" />
+    <string id="mm_traits_header" text="Traits de personnalité :" />
+    <string id="mm_compatibility_tooltip" text="Compatibilité amoureuse : {SCORE}%\n\nBasé sur la correspondance des traits de personnalité et de la relation. Plus le score est élevé, mieux c'est." />
+    <string id="mm_error_no_screen" text="Matchmaker : Aucune fenêtre active trouvée." />
+    <string id="mm_error_load_ui" text="Matchmaker : Impossible de charger le fichier d'interface utilisateur." />
+    <string id="mm_error_generic" text="Matchmaker: {ERROR}" />
+    <string id="mm_label_no_clan" text="Pas de clan." />
+    <string id="mm_label_unknown" text="Inconnu" />
+    <string id="mm_label_player_default" text="Joueur" />
+    <string id="mm_label_traveling" text="Voyage" />
+    <string id="mm_label_home" text="Accueil ({SETTLEMENT})" />
+    <string id="mm_label_married_to" text="Marié(e) à {SPOUSE}" />
+    <string id="mm_label_unmarried" text="Célibataire" />
+    <string id="mm_label_clan" text="Clan" />
+    <string id="mm_label_no_traits" text="Pas de traits notables." />
+    <string id="mm_col_tier" text="Niveau" />
+    <string id="mm_col_age" text="Âge" />
+    <string id="mm_col_dowry" text="Dot." />
+    <string id="mm_button_refresh" text="Actualiser" />
+    <string id="mm_button_propose" text="Proposer" />
+    <string id="mm_button_meet" text="Voir l'encyclopédie" />
+    <string id="mm_stat_compatibility" text="Harmonie" />
+    <string id="mm_stat_relation" text="Artisan" />
+    <string id="mm_stat_dowry" text="Dot. (ou : Montant de la dot)" />
+    <string id="mm_stat_clan_tier" text="Clan de niveau" />
+    <string id="mm_detail_skills" text="HABILITÉS" />
+    <string id="mm_detail_traits" text="CARACTÉRISTIQUES DE PERSONNALITÉ" />
+    <string id="mm_detail_empty" text="Sélectionnez un candidat dans la liste pour afficher son profil." />
+    <string id="mm_filter_unmarried_only" text="Célibataires uniquement" />
+    <string id="mm_filter_all" text="Tout afficher" />
+    <string id="mm_filter_married_only" text="Mariés uniquement" />
+    <string id="mm_filter_any_relation" text="Toute relation" />
+    <string id="mm_filter_positive_relation" text="Uniquement positif." />
+    <string id="mm_filter_friendly_relation" text="Amical (50+)" />
+    <string id="mm_settings_title" text="Matchmaker" />
+    <string id="mm_settings_group_general" text="Général" />
+    <string id="mm_settings_group_hotkey" text="Raccourci clavier" />
+    <string id="mm_settings_group_filters" text="Filtres des candidats." />
+    <string id="mm_settings_subgroup_age" text="Tranche d'âge" />
+    <string id="mm_settings_subgroup_gender" text="Genre" />
+    <string id="mm_settings_subgroup_exclusions" text="Exclusions" />
+    <string id="mm_settings_subgroup_skills" text="Compétences minimales." />
+    <string id="mm_settings_subgroup_relation" text="Relation" />
+    <string id="mm_settings_group_display" text="Options d'affichage" />
+    <string id="mm_settings_group_gameplay" text="Fonctionnalités du gameplay." />
+    <string id="mm_settings_enable_mod" text="Activer le mod" />
+    <string id="mm_settings_enable_mod_hint" text="Bouton principal pour activer ou désactiver complètement le mod Matchmaker." />
+    <string id="mm_settings_hotkey_key" text="Touche" />
+    <string id="mm_settings_hotkey_key_hint" text="La clé permet d'ouvrir Matchmaker. Elle ne fonctionne que sur la carte de campagne." />
+    <string id="mm_settings_hotkey_shift" text="SHIFT requis" />
+    <string id="mm_settings_hotkey_shift_hint" text="Lorsque cette fonction est activée, la touche MAJ doit être maintenue enfoncée tout en appuyant sur la touche souhaitée." />
+    <string id="mm_settings_hotkey_ctrl" text="CTRL requis" />
+    <string id="mm_settings_hotkey_ctrl_hint" text="Lorsque cette option est activée, la touche CTRL doit être maintenue enfoncée tout en appuyant sur la touche concernée." />
+    <string id="mm_settings_hotkey_alt" text="Nécessite ALT." />
+    <string id="mm_settings_hotkey_alt_hint" text="Lorsque cette option est activée, la touche ALT doit être maintenue enfoncée tout en appuyant sur la touche souhaitée." />
+    <string id="mm_settings_min_age" text="Âge minimum" />
+    <string id="mm_settings_min_age_hint" text="L'âge minimum pour les candidats au mariage." />
+    <string id="mm_settings_max_age" text="Âge maximum" />
+    <string id="mm_settings_max_age_hint" text="L'âge maximum pour les candidats au mariage." />
+    <string id="mm_settings_allow_same_sex" text="Autoriser les candidats de même sexe." />
+    <string id="mm_settings_allow_same_sex_hint" text="Désactivé (par défaut) : les candidats de même sexe n'apparaissent que là où un mod de mariage le permet. Activé : tous les candidats de même sexe sont affichés." />
+    <string id="mm_settings_exclude_clan_leaders" text="Exclure les chefs de clan" />
+    <string id="mm_settings_exclude_clan_leaders_hint" text="Lorsque cette option est activée, les chefs de clan sont masqués, sauf si un mod de mariage vous permet de les épouser." />
+    <string id="mm_settings_exclude_wanderers" text="Exclure les vagabonds" />
+    <string id="mm_settings_exclude_wanderers_hint" text="Lorsque cette option est activée, les personnages errants (compagnons sans statut noble) sont invisibles, sauf si un mod de mariage vous permet de les épouser." />
+    <string id="mm_settings_exclude_player_faction" text="Exclure mon clan et ma famille" />
+    <string id="mm_settings_exclude_player_faction_hint" text="Lorsque cette option est activée, les héros de votre propre clan et de votre famille proche (parents, enfants, frères et sœurs) seront exclus." />
+    <string id="mm_settings_exclude_prisoners" text="Exclure les prisonniers" />
+    <string id="mm_settings_exclude_prisoners_hint" text="Lorsque cette option est activée, les héros actuellement emprisonnés seront exclus." />
+    <string id="mm_settings_exclude_married" text="Par défaut : Masquer les héros déjà mariés." />
+    <string id="mm_settings_exclude_married_hint" text="Définit l'état par défaut du filtre de mariage dans le panneau. Peut être activé ou désactivé à tout moment sans avoir à rouvrir le panneau. Utile avec les mods qui permettent plusieurs mariages." />
+    <string id="mm_settings_min_stewardship" text="Intendance min." />
+    <string id="mm_settings_min_stewardship_hint" text="N'afficher que les candidats ayant au moins cette valeur de compétence en gestion. Définissez la valeur à 0 pour désactiver ce filtre." />
+    <string id="mm_settings_min_medicine" text="Médecine min." />
+    <string id="mm_settings_min_medicine_hint" text="N'afficher que les candidats ayant au moins ce niveau de compétence en Médecine. Définir sur 0 pour désactiver ce filtre." />
+    <string id="mm_settings_min_charm" text="Charme min." />
+    <string id="mm_settings_min_charm_hint" text="N'afficher que les candidats ayant au moins cette valeur de compétence Charme. Définir sur 0 pour désactiver ce filtre." />
+    <string id="mm_settings_min_leadership" text="Commandement min." />
+    <string id="mm_settings_min_leadership_hint" text="N'afficher que les candidats ayant au moins cette valeur de compétence en Leadership. Définir sur 0 pour désactiver ce filtre." />
+    <string id="mm_settings_min_relation" text="Relation minimale" />
+    <string id="mm_settings_min_relation_hint" text="N'afficher que les candidats ayant un score de relation d'au moins :. Définir sur -100 pour désactiver ce filtre." />
+    <string id="mm_settings_show_age" text="Veuillez indiquer votre âge" />
+    <string id="mm_settings_show_age_hint" text="Lorsque cette option est activée, l'âge est affiché dans les lignes de la liste des candidats." />
+    <string id="mm_settings_show_clan" text="Affichez le nom du clan" />
+    <string id="mm_settings_show_clan_hint" text="Lorsque cette option est activée, le nom du clan est affiché dans les lignes de la liste des candidats." />
+    <string id="mm_settings_show_clan_tier" text="Afficher le niveau du clan." />
+    <string id="mm_settings_show_clan_tier_hint" text="Lorsque cette option est activée, le niveau du clan est affiché dans le panneau de détails." />
+    <string id="mm_settings_show_culture" text="Afficher la culture." />
+    <string id="mm_settings_show_culture_hint" text="Lorsque cette option est activée, la culture est affichée dans les lignes de la liste des candidats." />
+    <string id="mm_settings_show_location" text="Afficher le lieu" />
+    <string id="mm_settings_show_location_hint" text="Lorsque cette option est activée, la position actuelle est affichée dans le panneau de détails." />
+    <string id="mm_settings_show_relation" text="Afficher la relation" />
+    <string id="mm_settings_show_relation_hint" text="Lorsque cette option est activée, le score de relation est affiché dans les lignes de la liste des candidats et dans le panneau de détails." />
+    <string id="mm_settings_show_compatibility" text="Affichez le score de compatibilité" />
+    <string id="mm_settings_show_compatibility_hint" text="Lorsque cette option est activée, le score de compatibilité pour les relations amoureuses est affiché dans les lignes des candidats et dans le panneau de détails." />
+    <string id="mm_settings_show_dowry" text="Afficher le coût de la dot." />
+    <string id="mm_settings_show_dowry_hint" text="Lorsque cette option est activée, le coût estimé de la dot est affiché dans le panneau de détails." />
+    <string id="mm_settings_show_skills" text="Afficher les compétences." />
+    <string id="mm_settings_show_skills_hint" text="Lorsque cette option est activée, les compétences clés sont affichées dans le panneau de détails." />
+    <string id="mm_settings_show_leadership" text="Faites preuve de leadership" />
+    <string id="mm_settings_show_leadership_hint" text="Lorsque cette option est activée, la compétence de leadership est affichée dans le panneau de détails." />
+    <string id="mm_settings_show_trade" text="Afficher l'échange." />
+    <string id="mm_settings_show_trade_hint" text="Lorsque cette option est activée, la compétence commerciale est affichée dans le panneau de détails." />
+    <string id="mm_settings_show_traits" text="Afficher les traits de personnalité." />
+    <string id="mm_settings_show_traits_hint" text="Lorsque cette option est activée, les traits de personnalité sont affichés dans le panneau de détails." />
+    <string id="mm_settings_enable_meet" text="Activez la fonctionnalité &quot;Rencontres&quot; (Consulter l'encyclopédie)" />
+    <string id="mm_settings_enable_meet_hint" text="Lorsque cette option est activée, un bouton dans le panneau de détails ouvre la page de l'encyclopédie du candidat." />
+    <string id="mm_settings_show_all_heroes" text="Afficher tous les héros (Ignorer le brouillard de guerre)." />
+    <string id="mm_settings_show_all_heroes_hint" text="Lorsque cette option est activée, elle affiche TOUS les héros disponibles, quel que soit le fait que vous les ayez rencontrés ou non dans le jeu." />
+    <string id="mm_settings_enable_quick_marriage" text="Activer le mariage rapide" />
+    <string id="mm_settings_enable_quick_marriage_hint" text="Lorsque cette option est activée, un bouton &quot;Proposer&quot; apparaît dans le panneau de détails pour permettre de faire des demandes en mariage instantanées." />
+    <string id="mm_propose_cant_afford" text="Vous ne pouvez pas vous permettre la dot de {DOWRY} pièces d'or. Vous n'avez que {GOLD} pièces d'or." />
+    <string id="mm_propose_title" text="Demande en mariage" />
+    <string id="mm_propose_confirm" text="Voulez-vous épouser {CANDIDATE_NAME} ?\n\nCoût de la dot : {DOWRY} pièces d'or\nVotre or : {GOLD} pièces d'or" />
+    <string id="mm_propose_warn_candidate_leads" text="\n\nNote : {CANDIDATE} est en position de supériorité par rapport à {CLAN}. La décision concernant le sort de ce clan appartient à votre conjoint(e), et aucune dot n'est versée." />
+    <string id="mm_propose_warn_player_married" text="Note : Vous êtes actuellement marié(e) à {SPOUSE}." />
+    <string id="mm_propose_warn_candidate_married" text="Attention : {CANDIDATE} est actuellement marié(e) à {SPOUSE}." />
+    <string id="mm_propose_yes" text="Proposer" />
+    <string id="mm_propose_no" text="Annuler" />
+    <string id="mm_propose_success" text="Vous êtes maintenant marié(e) à {SPOUSE_NAME}!" />
+    <string id="mm_propose_refused_leaders" text="Vous et {CANDIDATE} dirigez tous les deux un clan. Le jeu ne permet pas à deux chefs de clan de se marier. Un mod qui autorise les mariages, comme &quot;Spouses Reforged&quot;, est nécessaire." />
+    <string id="mm_propose_refused" text="Les règles relatives au mariage ne vous permettent pas de vous marier avec {CANDIDATE}. Aucune dot n'a été versée." />
+    <string id="mm_propose_error" text="Mariage échoué : {ERROR}" />
+    <string id="mm_settings_update_notice" text="Avis de mise à jour." />
+    <string id="mm_settings_update_notice_hint" text="Une fois au démarrage de chaque partie, le jeu interroge alkeari.com pour connaître la dernière version de Matchmaker et affiche un message si une version plus récente est disponible. Le jeu n'envoie aucune information sur vous ou votre jeu." />
+    <string id="mm_update_notice" text="Matchmaker {NEWER} est disponible. Vous utilisez actuellement {CURRENT}." />
+  </strings>
+</base>

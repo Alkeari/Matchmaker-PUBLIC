@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" type="string">
+  <tags>
+    <tag language="Русский" />
+  </tags>
+  <strings>
+    <string id="mm_title" text="Matchmaker" />
+    <string id="mm_sort_name" text="Имя" />
+    <string id="mm_sort_age" text="Возраст" />
+    <string id="mm_sort_relation" text="Отношение." />
+    <string id="mm_sort_compatibility" text="Совм." />
+    <string id="mm_sort_dowry" text="Приданое" />
+    <string id="mm_sort_clan_tier" text="Уровень" />
+    <string id="mm_sort_stewardship" text="Управление" />
+    <string id="mm_sort_medicine" text="Медицина" />
+    <string id="mm_sort_charm" text="Обаяние" />
+    <string id="mm_sort_engineering" text="Инженерия" />
+    <string id="mm_sort_leadership" text="Лидерство" />
+    <string id="mm_sort_trade" text="Торговля" />
+    <string id="mm_sort_skill" text="Навык" />
+    <string id="mm_candidate_count_singular" text="Найдено {COUNT} кандидатов." />
+    <string id="mm_candidate_count_plural" text="Найдено {COUNT} кандидатов." />
+    <string id="mm_skills_tooltip" text="Управление: {STEWARDSHIP}\nМедицина: {MEDICINE}\nОбаяние: {CHARM}\nИнженерия: {ENGINEERING}\nЛидерство: {LEADERSHIP}\nТорговля: {TRADE}" />
+    <string id="mm_traits_header" text="Личностные черты:" />
+    <string id="mm_compatibility_tooltip" text="Совместимость в романтических отношениях: {SCORE}%\n\nОсновано на совпадении черт характера и взаимоотношений. Чем выше значение, тем лучше." />
+    <string id="mm_error_no_screen" text="Matchmaker: Не удалось найти активный экран." />
+    <string id="mm_error_load_ui" text="Matchmaker: Не удалось загрузить префаб пользовательского интерфейса." />
+    <string id="mm_error_generic" text="Сваха: {ERROR}" />
+    <string id="mm_label_no_clan" text="Без клана" />
+    <string id="mm_label_unknown" text="Неизвестно" />
+    <string id="mm_label_player_default" text="Игрок" />
+    <string id="mm_label_traveling" text="Путешествие" />
+    <string id="mm_label_home" text="Главная ({SETTLEMENT})" />
+    <string id="mm_label_married_to" text="Женат(а) на {SPOUSE}" />
+    <string id="mm_label_unmarried" text="Не в браке" />
+    <string id="mm_label_clan" text="Клан" />
+    <string id="mm_label_no_traits" text="Отличительных черт не обнаружено." />
+    <string id="mm_col_tier" text="Уровень" />
+    <string id="mm_col_age" text="Возраст" />
+    <string id="mm_col_dowry" text="Приданое" />
+    <string id="mm_button_refresh" text="Обновить" />
+    <string id="mm_button_propose" text="Предлагаю" />
+    <string id="mm_button_meet" text="Просмотреть энциклопедию." />
+    <string id="mm_stat_compatibility" text="Совместитель" />
+    <string id="mm_stat_relation" text="Ремесленник" />
+    <string id="mm_stat_dowry" text="Приблизительная сумма приданого" />
+    <string id="mm_stat_clan_tier" text="Уровень клана" />
+    <string id="mm_detail_skills" text="НАВЫКИ" />
+    <string id="mm_detail_traits" text="ЛИЧНОСТНЫЕ КАЧЕСТВА" />
+    <string id="mm_detail_empty" text="Выберите кандидата из списка, чтобы посмотреть его профиль." />
+    <string id="mm_filter_unmarried_only" text="Только для неженатых" />
+    <string id="mm_filter_all" text="Показать всех" />
+    <string id="mm_filter_married_only" text="Только для женатых" />
+    <string id="mm_filter_any_relation" text="Любая связь." />
+    <string id="mm_filter_positive_relation" text="Только положительные." />
+    <string id="mm_filter_friendly_relation" text="Дружелюбные (50+)" />
+    <string id="mm_settings_title" text="Matchmaker" />
+    <string id="mm_settings_group_general" text="Общие" />
+    <string id="mm_settings_group_hotkey" text="Горячая клавиша" />
+    <string id="mm_settings_group_filters" text="Критерии отбора кандидатов" />
+    <string id="mm_settings_subgroup_age" text="Возрастной диапазон" />
+    <string id="mm_settings_subgroup_gender" text="Пол" />
+    <string id="mm_settings_subgroup_exclusions" text="Исключения" />
+    <string id="mm_settings_subgroup_skills" text="Минимальные требования к навыкам." />
+    <string id="mm_settings_subgroup_relation" text="Отношения" />
+    <string id="mm_settings_group_display" text="Параметры отображения" />
+    <string id="mm_settings_group_gameplay" text="Особенности игрового процесса." />
+    <string id="mm_settings_enable_mod" text="Включить мод" />
+    <string id="mm_settings_enable_mod_hint" text="Главный переключатель для полного включения или выключения модификации &quot;Matchmaker&quot;." />
+    <string id="mm_settings_hotkey_key" text="Ключ" />
+    <string id="mm_settings_hotkey_key_hint" text="Чтобы открыть &quot;Сводника&quot;, используйте ключ. Работает только на карте кампании." />
+    <string id="mm_settings_hotkey_shift" text="Требуется переключение" />
+    <string id="mm_settings_hotkey_shift_hint" text="При включении, клавиша SHIFT должна быть нажата во время нажатия на другую клавишу." />
+    <string id="mm_settings_hotkey_ctrl" text="Требуется нажатие клавиши CTRL." />
+    <string id="mm_settings_hotkey_ctrl_hint" text="При включении, клавиша CTRL должна быть нажата во время нажатия на другую клавишу." />
+    <string id="mm_settings_hotkey_alt" text="Требуется ALT" />
+    <string id="mm_settings_hotkey_alt_hint" text="При включении, клавиша ALT должна быть нажата и удерживаться при нажатии на другую клавишу." />
+    <string id="mm_settings_min_age" text="Минимальный возраст" />
+    <string id="mm_settings_min_age_hint" text="Минимальный возраст для кандидатов в супруги." />
+    <string id="mm_settings_max_age" text="Максимальный возраст" />
+    <string id="mm_settings_max_age_hint" text="Максимальный возраст для кандидатов в супруги." />
+    <string id="mm_settings_allow_same_sex" text="Разрешить участие кандидатов из числа представителей ЛГБТК+ сообщества" />
+    <string id="mm_settings_allow_same_sex_hint" text="Off (по умолчанию): кандидаты одного пола отображаются только в тех случаях, когда это разрешено модом, добавляющим возможность заключения брака. On: отображаются все кандидаты одного пола." />
+    <string id="mm_settings_exclude_clan_leaders" text="Исключить лидеров кланов" />
+    <string id="mm_settings_exclude_clan_leaders_hint" text="Когда эта функция включена, лидеры кланов скрыты, за исключением случаев, когда мод, добавляющий возможность брака, позволяет вам вступить с ними в брак." />
+    <string id="mm_settings_exclude_wanderers" text="Исключить бродяг." />
+    <string id="mm_settings_exclude_wanderers_hint" text="Когда эта опция включена, бродяги (компаньоны, не имеющие дворянского статуса) будут скрыты, если только мод, добавляющий возможность брака, не позволит вам вступить с ними в брак." />
+    <string id="mm_settings_exclude_player_faction" text="Исключить свой клан и семью" />
+    <string id="mm_settings_exclude_player_faction_hint" text="Когда эта функция включена, герои из вашего собственного клана и ваши близкие родственники (родители, дети, братья и сестры) будут исключены." />
+    <string id="mm_settings_exclude_prisoners" text="Исключить заключенных" />
+    <string id="mm_settings_exclude_prisoners_hint" text="Когда эта опция включена, герои, которые в настоящее время находятся в заключении, будут исключены." />
+    <string id="mm_settings_exclude_married" text="По умолчанию: скрывать героев, которые уже состоят в браке" />
+    <string id="mm_settings_exclude_married_hint" text="Устанавливает состояние фильтра поиска супругов, отображаемого в панели. Может быть включен или выключен в любое время без повторного открытия панели. Полезно для модов, позволяющих заключать несколько браков." />
+    <string id="mm_settings_min_stewardship" text="Министерство управления" />
+    <string id="mm_settings_min_stewardship_hint" text="Показывать только кандидатов, у которых значение навыка &quot;Управление&quot; не ниже указанного. Установите значение 0, чтобы отключить этот фильтр." />
+    <string id="mm_settings_min_medicine" text="Министерство здравоохранения" />
+    <string id="mm_settings_min_medicine_hint" text="Показывать только кандидатов, у которых значение навыка &quot;Медицина&quot; не ниже указанного. Установите значение 0, чтобы отключить этот фильтр." />
+    <string id="mm_settings_min_charm" text="Мин. обаяние" />
+    <string id="mm_settings_min_charm_hint" text="Показывать только персонажей с уровнем навыка &quot;Обаяние&quot; не ниже указанного. Установите значение 0, чтобы отключить этот фильтр." />
+    <string id="mm_settings_min_leadership" text="Минимальный уровень лидерства." />
+    <string id="mm_settings_min_leadership_hint" text="Показывать только кандидатов с уровнем навыка Лидерства не ниже указанного. Установите значение 0, чтобы отключить этот фильтр." />
+    <string id="mm_settings_min_relation" text="Минимальная связь" />
+    <string id="mm_settings_min_relation_hint" text="Показывать только кандидатов с рейтингом соответствия не ниже указанного. Установите значение -100, чтобы отключить этот фильтр." />
+    <string id="mm_settings_show_age" text="Показывать возраст" />
+    <string id="mm_settings_show_age_hint" text="Когда эта функция включена, возраст отображается в строках списка кандидатов." />
+    <string id="mm_settings_show_clan" text="Показать название клана" />
+    <string id="mm_settings_show_clan_hint" text="Когда эта функция включена, название клана отображается в строках списка кандидатов." />
+    <string id="mm_settings_show_clan_tier" text="Показать уровень клана" />
+    <string id="mm_settings_show_clan_tier_hint" text="Когда эта функция включена, уровень клана отображается в детальной панели." />
+    <string id="mm_settings_show_culture" text="Показать культуру." />
+    <string id="mm_settings_show_culture_hint" text="Когда эта функция включена, информация о культуре отображается в строках списка кандидатов." />
+    <string id="mm_settings_show_location" text="Показать местоположение." />
+    <string id="mm_settings_show_location_hint" text="При включении отображается текущее местоположение в панели подробностей." />
+    <string id="mm_settings_show_relation" text="Показать связь" />
+    <string id="mm_settings_show_relation_hint" text="Когда эта функция включена, оценка взаимосвязи отображается в строках списка кандидатов и в панели подробной информации." />
+    <string id="mm_settings_show_compatibility" text="Показать оценку совместимости" />
+    <string id="mm_settings_show_compatibility_hint" text="Когда эта функция включена, показатель совместимости в романтическом плане отображается в строках с кандидатами и в детальной панели." />
+    <string id="mm_settings_show_dowry" text="Показать стоимость приданого" />
+    <string id="mm_settings_show_dowry_hint" text="Когда эта функция включена, предполагаемая стоимость выкупа отображается в панели подробностей." />
+    <string id="mm_settings_show_skills" text="Показать навыки" />
+    <string id="mm_settings_show_skills_hint" text="Когда эта функция включена, основные навыки отображаются в панели подробной информации." />
+    <string id="mm_settings_show_leadership" text="Продемонстрируйте лидерские качества" />
+    <string id="mm_settings_show_leadership_hint" text="Когда эта функция включена, навык &quot;Лидерство&quot; отображается в детальной панели." />
+    <string id="mm_settings_show_trade" text="Показать предложения" />
+    <string id="mm_settings_show_trade_hint" text="Когда эта функция включена, информация о навыке торговли отображается в детальной панели." />
+    <string id="mm_settings_show_traits" text="Показать черты характера." />
+    <string id="mm_settings_show_traits_hint" text="Когда эта функция включена, черты характера отображаются в панели подробной информации." />
+    <string id="mm_settings_enable_meet" text="Включить &quot;Встречи&quot; (Просмотреть энциклопедию)" />
+    <string id="mm_settings_enable_meet_hint" text="Когда эта функция включена, кнопка в панели подробной информации открывает страницу кандидата в энциклопедии." />
+    <string id="mm_settings_show_all_heroes" text="Показать всех героев (игнорировать туман войны)" />
+    <string id="mm_settings_show_all_heroes_hint" text="Когда включено, отображает ВСЕ доступные герои, независимо от того, встречали ли вы их в игре." />
+    <string id="mm_settings_enable_quick_marriage" text="Включить функцию быстрого заключения брака" />
+    <string id="mm_settings_enable_quick_marriage_hint" text="Когда эта функция включена, в панели подробной информации отображается кнопка &quot;Предложить&quot;, которая позволяет мгновенно сделать предложение о браке." />
+    <string id="mm_propose_cant_afford" text="Вы не можете позволить себе выкуп в {DOWRY} золота. У вас есть только {GOLD} золота." />
+    <string id="mm_propose_title" text="Предложение руки и сердца" />
+    <string id="mm_propose_confirm" text="Вы хотите жениться/выйти замуж за {CANDIDATE_NAME}? \n \n Стоимость приданого: {DOWRY} золота. \n У вас есть: {GOLD} золота" />
+    <string id="mm_propose_warn_candidate_leads" text="\n\nОбратите внимание: {CANDIDATE} ведет войну с {CLAN}. Решение о том, что произойдет с этим кланом, принимает ваш супруг/супруга (в зависимости от выбранного режима игры), и выплата выкупа не производится." />
+    <string id="mm_propose_warn_player_married" text="Обратите внимание: В настоящее время вы состоите в браке с {SPOUSE}." />
+    <string id="mm_propose_warn_candidate_married" text="Предупреждение: {CANDIDATE} в настоящее время состоит в браке с {SPOUSE}." />
+    <string id="mm_propose_yes" text="Предлагаю" />
+    <string id="mm_propose_no" text="Отмена" />
+    <string id="mm_propose_success" text="Вы теперь женаты/замужем на {SPOUSE_NAME}!" />
+    <string id="mm_propose_refused_leaders" text="Вы и {CANDIDATE} оба являетесь лидерами кланов. В игре нельзя, чтобы два лидера кланов были женаты. Для этого требуется модификация, добавляющая возможность заключения браков, например, &quot;Spouses Reforged&quot;." />
+    <string id="mm_propose_refused" text="Правила брака не позволяют вам вступить в брак с {CANDIDATE}. Никакого выкупа не было уплачено." />
+    <string id="mm_propose_error" text="Брак не состоялся: {ERROR}" />
+    <string id="mm_settings_update_notice" text="Уведомление об обновлении." />
+    <string id="mm_settings_update_notice_hint" text="При запуске игры один раз запрашивается информация с сайта alkeari.com о самой новой версии Matchmaker и отображается сообщение, если доступна более новая версия. Никакой информации о вас или вашей игре не передается." />
+    <string id="mm_update_notice" text="Matchmaker {NEWER} уже выпущен. У вас установлена версия {CURRENT}." />
+  </strings>
+</base>

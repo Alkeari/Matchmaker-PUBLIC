@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" type="string">
+  <tags>
+    <tag language="Türkçe" />
+  </tags>
+  <strings>
+    <string id="mm_title" text="Eşleştirici" />
+    <string id="mm_sort_name" text="Adı" />
+    <string id="mm_sort_age" text="Yaş" />
+    <string id="mm_sort_relation" text="İlişki." />
+    <string id="mm_sort_compatibility" text="Uyum" />
+    <string id="mm_sort_dowry" text="Çeyiz" />
+    <string id="mm_sort_clan_tier" text="Seviye" />
+    <string id="mm_sort_stewardship" text="Yönetim" />
+    <string id="mm_sort_medicine" text="Tıp" />
+    <string id="mm_sort_charm" text="Çekicilik" />
+    <string id="mm_sort_engineering" text="Mühendislik" />
+    <string id="mm_sort_leadership" text="Liderlik" />
+    <string id="mm_sort_trade" text="Takas" />
+    <string id="mm_sort_skill" text="Beceri" />
+    <string id="mm_candidate_count_singular" text="{COUNT} aday bulundu." />
+    <string id="mm_candidate_count_plural" text="{COUNT} aday bulundu." />
+    <string id="mm_skills_tooltip" text="{STEWARDSHIP}: Yönetim&#10;{MEDICINE}: Tıp&#10;{CHARM}: Karizma&#10;{ENGINEERING}: Mühendislik&#10;{LEADERSHIP}: Liderlik&#10;{TRADE}: Ticaret" />
+    <string id="mm_traits_header" text="Kişilik Özellikleri:" />
+    <string id="mm_compatibility_tooltip" text="Romantizm Uyumluluğu: {SCORE}%\n\nKişilik özellikleri ve ilişkiye göre belirlenir. Daha yüksek değerler daha iyidir." />
+    <string id="mm_error_no_screen" text="Eşleştirici: Aktif bir ekran bulunamadı." />
+    <string id="mm_error_load_ui" text="Matchmaker: Kullanıcı arayüzü önceden tanımlı dosyasını yükleyemedi." />
+    <string id="mm_error_generic" text="Eşleştirici: {ERROR}" />
+    <string id="mm_label_no_clan" text="Klan Yok" />
+    <string id="mm_label_unknown" text="Bilinmeyen" />
+    <string id="mm_label_player_default" text="Oyuncu" />
+    <string id="mm_label_traveling" text="Seyahat." />
+    <string id="mm_label_home" text="Ev ({SETTLEMENT})" />
+    <string id="mm_label_married_to" text="{SPOUSE} ile evli." />
+    <string id="mm_label_unmarried" text="Bekar" />
+    <string id="mm_label_clan" text="Klan" />
+    <string id="mm_label_no_traits" text="Belirgin özellikler bulunmuyor." />
+    <string id="mm_col_tier" text="Seviye" />
+    <string id="mm_col_age" text="Yaş" />
+    <string id="mm_col_dowry" text="Çeyiz" />
+    <string id="mm_button_refresh" text="Yenile" />
+    <string id="mm_button_propose" text="Öner." />
+    <string id="mm_button_meet" text="Ansiklopediyi Görüntüle" />
+    <string id="mm_stat_compatibility" text="Uyumlu" />
+    <string id="mm_stat_relation" text="Zanaatkar" />
+    <string id="mm_stat_dowry" text="Tahmini Mühür Bedeli" />
+    <string id="mm_stat_clan_tier" text="Klan Seviyesi" />
+    <string id="mm_detail_skills" text="BECERİLER" />
+    <string id="mm_detail_traits" text="KİŞİLİK ÖZELLİKLERİ" />
+    <string id="mm_detail_empty" text="Listedeki adaylardan birini seçerek profilini görüntüleyebilirsiniz." />
+    <string id="mm_filter_unmarried_only" text="Evlenmemişler Sadece" />
+    <string id="mm_filter_all" text="Tümünü Göster" />
+    <string id="mm_filter_married_only" text="Sadece Evli Çiftler" />
+    <string id="mm_filter_any_relation" text="Herhangi Bir İlişki" />
+    <string id="mm_filter_positive_relation" text="Sadece Olumlu" />
+    <string id="mm_filter_friendly_relation" text="Sıcakkanlı (50 yaş ve üzeri)" />
+    <string id="mm_settings_title" text="Eşleştirici" />
+    <string id="mm_settings_group_general" text="Genel" />
+    <string id="mm_settings_group_hotkey" text="Kısayol tuşu" />
+    <string id="mm_settings_group_filters" text="Aday Filtreleri" />
+    <string id="mm_settings_subgroup_age" text="Yaş Aralığı" />
+    <string id="mm_settings_subgroup_gender" text="Cinsiyet" />
+    <string id="mm_settings_subgroup_exclusions" text="İstisnalar" />
+    <string id="mm_settings_subgroup_skills" text="Minimum Yetenekler" />
+    <string id="mm_settings_subgroup_relation" text="İlişki" />
+    <string id="mm_settings_group_display" text="Görüntü Ayarları" />
+    <string id="mm_settings_group_gameplay" text="Oyun Özellikleri" />
+    <string id="mm_settings_enable_mod" text="Modu etkinleştir." />
+    <string id="mm_settings_enable_mod_hint" text="Ana anahtarı kullanarak, &quot;Matchmaker&quot; modunu tamamen etkinleştirebilir veya devre dışı bırakabilirsiniz." />
+    <string id="mm_settings_hotkey_key" text="Anahtar" />
+    <string id="mm_settings_hotkey_key_hint" text="Açmak için kullanılan anahtar. Sadece Harita modunda çalışır." />
+    <string id="mm_settings_hotkey_shift" text="SHIFT tuşuna basın." />
+    <string id="mm_settings_hotkey_shift_hint" text="Etkinleştirildiğinde, SHIFT tuşu basılı tutulurken diğer tuşa basılmalıdır." />
+    <string id="mm_settings_hotkey_ctrl" text="CTRL tuşuna basmayı gerektirir." />
+    <string id="mm_settings_hotkey_ctrl_hint" text="Etkinleştirildiğinde, diğer tuşa basılırken CTRL tuşuna basılı tutulmalıdır." />
+    <string id="mm_settings_hotkey_alt" text="ALT gerekli." />
+    <string id="mm_settings_hotkey_alt_hint" text="Açık bırakıldığında, ALT tuşu basılı tutulurken ilgili tuşa basılmalıdır." />
+    <string id="mm_settings_min_age" text="En az yaş" />
+    <string id="mm_settings_min_age_hint" text="Eş adayları için belirlenen asgari yaş." />
+    <string id="mm_settings_max_age" text="Maksimum Yaş" />
+    <string id="mm_settings_max_age_hint" text="Eş adayları için maksimum yaş sınırı." />
+    <string id="mm_settings_allow_same_sex" text="Aynı cinsiyetten adaylara izin ver." />
+    <string id="mm_settings_allow_same_sex_hint" text="Kapalı (varsayılan): Aynı cinsiyetten adaylar, yalnızca evlilik modifikasyonları bu tür çiftleri destekliyorsa görünür. Açık: Herhangi bir cinsiyetten aday gösterilir." />
+    <string id="mm_settings_exclude_clan_leaders" text="Klan liderlerini hariç tutun" />
+    <string id="mm_settings_exclude_clan_leaders_hint" text="Etkinleştirildiğinde, klan liderleri gizlenir, ancak bir eşlilik modunun size onları evlenmenize izin vermesi durumunda görünürler." />
+    <string id="mm_settings_exclude_wanderers" text="Geçici Oyuncular" />
+    <string id="mm_settings_exclude_wanderers_hint" text="Etkinleştirildiğinde, soylu olmayan ve sadece gezgin olarak tanımlanan karakterler, bir eşlilik modunun size onları evlendirmenize izin vermediği sürece gizli kalır." />
+    <string id="mm_settings_exclude_player_faction" text="Kendi klanınızı ve ailenizi hariç tutun" />
+    <string id="mm_settings_exclude_player_faction_hint" text="Etkinleştirildiğinde, kendi klanınızdan ve yakın ailenizden (ebeveynler, çocuklar, kardeşler) olan kahramanlar hariç tutulacaktır." />
+    <string id="mm_settings_exclude_prisoners" text="Mahkumları hariç tut." />
+    <string id="mm_settings_exclude_prisoners_hint" text="Etkinleştirildiğinde, şu anda tutuklu olan kahramanlar listeden çıkarılacaktır." />
+    <string id="mm_settings_exclude_married" text="Evli olan kahramanları gizle (varsayılan ayar)" />
+    <string id="mm_settings_exclude_married_hint" text="Panel içindeki evlilik filtresinin varsayılan durumunu ayarlar. Bu ayar, paneli yeniden açmadan herhangi bir zamanda değiştirilebilir. Birden fazla evliliği mümkün kılan modlarla kullanışlıdır." />
+    <string id="mm_settings_min_stewardship" text="En az bakım gereksinimi" />
+    <string id="mm_settings_min_stewardship_hint" text="En az bu Yönetim beceri değerine sahip adayları göster. Filtreyi devre dışı bırakmak için 0 olarak ayarlayın." />
+    <string id="mm_settings_min_medicine" text="En az İlaç." />
+    <string id="mm_settings_min_medicine_hint" text="En az bu İlaç beceri değerine sahip adayları göster. Bu filtreyi devre dışı bırakmak için 0 olarak ayarlayın." />
+    <string id="mm_settings_min_charm" text="En az çekicilik" />
+    <string id="mm_settings_min_charm_hint" text="Sadece &quot;Karizma&quot; beceri değeri en az bu değer olan adayları gösterin. Bu filtreyi devre dışı bırakmak için 0 olarak ayarlayın." />
+    <string id="mm_settings_min_leadership" text="En az liderlik" />
+    <string id="mm_settings_min_leadership_hint" text="En az bu Liderlik beceri değerine sahip adayları göster. Filtreyi devre dışı bırakmak için 0 olarak ayarlayın." />
+    <string id="mm_settings_min_relation" text="En Düşük İlişki" />
+    <string id="mm_settings_min_relation_hint" text="Sadece en az bu ilişki puanına sahip adayları gösterin. Bu filtreyi devre dışı bırakmak için -100 değerini ayarlayın." />
+    <string id="mm_settings_show_age" text="Yaşı göster" />
+    <string id="mm_settings_show_age_hint" text="Etkinleştirildiğinde, yaş adayın listesi satırlarında gösterilir." />
+    <string id="mm_settings_show_clan" text="Klan adını göster" />
+    <string id="mm_settings_show_clan_hint" text="Etkinleştirildiğinde, klan adı aday listesi satırlarında gösterilir." />
+    <string id="mm_settings_show_clan_tier" text="Klan Seviyesini Göster" />
+    <string id="mm_settings_show_clan_tier_hint" text="Açık bırakıldığında, klan seviyesi ayrıntı panelinde gösterilir." />
+    <string id="mm_settings_show_culture" text="Kültürü göster" />
+    <string id="mm_settings_show_culture_hint" text="Etkinleştirildiğinde, kültür bilgisi aday listesi satırlarında gösterilir." />
+    <string id="mm_settings_show_location" text="Konumu göster" />
+    <string id="mm_settings_show_location_hint" text="Etkinleştirildiğinde, mevcut konum detay panelinde gösterilir." />
+    <string id="mm_settings_show_relation" text="İlişkiyi Göster" />
+    <string id="mm_settings_show_relation_hint" text="Etkinleştirildiğinde, ilişki puanı aday listesi satırlarında ve detay panelinde gösterilir." />
+    <string id="mm_settings_show_compatibility" text="Uyumluluk Puanını Göster" />
+    <string id="mm_settings_show_compatibility_hint" text="Açık bırakıldığında, uyum puanı, potansiyel eşleşmelerin listesinde ve detay paneline gösterilir." />
+    <string id="mm_settings_show_dowry" text="Müşterek mirasın değerini göster" />
+    <string id="mm_settings_show_dowry_hint" text="Açık bırakıldığında, tahmini evlilik hediyesi maliyeti ayrıntı panelinde gösterilir." />
+    <string id="mm_settings_show_skills" text="Becerileri göster" />
+    <string id="mm_settings_show_skills_hint" text="Etkinleştirildiğinde, önemli beceriler detay panelinde gösterilir." />
+    <string id="mm_settings_show_leadership" text="Liderliği Göster." />
+    <string id="mm_settings_show_leadership_hint" text="Liderlik becerisi etkinleştirildiğinde, detay paneli üzerinde görüntülenir." />
+    <string id="mm_settings_show_trade" text="Takası göster" />
+    <string id="mm_settings_show_trade_hint" text="Açık olduğunda, &quot;Ticaret Becerisi&quot; ayrıntı panelinde görüntülenir." />
+    <string id="mm_settings_show_traits" text="Kişilik Özelliklerini Gösterin" />
+    <string id="mm_settings_show_traits_hint" text="Etkinleştirildiğinde, kişilik özellikleri detay panelinde gösterilir." />
+    <string id="mm_settings_enable_meet" text="&quot;Meet&quot; özelliğini etkinleştirin (Ansiklopediyi görüntüleyin)" />
+    <string id="mm_settings_enable_meet_hint" text="Açık bırakıldığında, detay paneli içindeki bir düğme, adayın &quot;Ansiklopedi&quot; sayfasını açar." />
+    <string id="mm_settings_show_all_heroes" text="Tüm Kahramanları Göster (Savaş Sisini Göz Ardı Et)" />
+    <string id="mm_settings_show_all_heroes_hint" text="Açık bırakıldığında, oyunda onlarla karşılaşmış olmanıza bakılmaksızın, tüm uygun kahramanları gösterir." />
+    <string id="mm_settings_enable_quick_marriage" text="Hızlı Evliliği Etkinleştir" />
+    <string id="mm_settings_enable_quick_marriage_hint" text="Açık bırakıldığında, detay paneline &quot;Teklif Et&quot; adlı bir düğme eklenir, böylece anında evlilik teklifleri yapılabilir." />
+    <string id="mm_propose_cant_afford" text="{DOWRY} altın miktarını karşılayacak kadar paranız yok. Sizin sadece {GOLD} altınınız var." />
+    <string id="mm_propose_title" text="Evlilik Teklifi" />
+    <string id="mm_propose_confirm" text="{CANDIDATE_NAME} ile evlenmek istiyor musunuz?\n\nÇeyiz Bedeli: {DOWRY} altın\nSizin Altınınız: {GOLD} altın" />
+    <string id="mm_propose_warn_candidate_leads" text="\n\nNot: {CANDIDATE}, {CLAN}'i yönetir. Eşiniz, bu klanla ilgili olacakları belirler ve herhangi bir &quot;nisan&quot; (gelinlik hediyesi) ödenmez." />
+    <string id="mm_propose_warn_player_married" text="Not: Şu anda {SPOUSE} ile evlisiniz." />
+    <string id="mm_propose_warn_candidate_married" text="Uyarı: {CANDIDATE} şu anda {SPOUSE} ile evli." />
+    <string id="mm_propose_yes" text="Öner." />
+    <string id="mm_propose_no" text="İptal" />
+    <string id="mm_propose_success" text="Şimdi {SPOUSE_NAME} ile evlisiniz!" />
+    <string id="mm_propose_refused_leaders" text="Siz ve {CANDIDATE} her ikiniz de bir klanı yönetiyorsunuz. Oyun, iki klan liderinin evlenmesine izin vermiyor. Bu durumu değiştiren, örneğin &quot;Spouses Reforged&quot; gibi bir modun kullanılması gerekiyor." />
+    <string id="mm_propose_refused" text="Evlilik kuralları, sizin {CANDIDATE} ile evlenmenize izin vermiyor. Herhangi bir miktar &quot;mahr&quot; (düğün hediyesi) ödenmedi." />
+    <string id="mm_propose_error" text="Evlilik başarısız oldu: {ERROR}" />
+    <string id="mm_settings_update_notice" text="Güncelleme Bildirimi" />
+    <string id="mm_settings_update_notice_hint" text="Oyun başladığında, alkeari.com adresine hangi Matchmaker sürümünün en yeni olduğunu sorar ve daha yeni bir sürüm mevcut olduğunda bir mesaj gösterir. Sizinle veya oyununuzla ilgili hiçbir bilgi göndermez." />
+    <string id="mm_update_notice" text="Matchmaker {NEWER} çıktı. Siz {CURRENT} sürümünü kullanıyorsunuz." />
+  </strings>
+</base>
